@@ -1,0 +1,1488 @@
+[
+  {
+    "slug": "thuc-hanh-then",
+    "title": "Thực hành Then: Từ tiếng hát thỉnh mời cõi Trời đến di sản của nhân loại",
+    "category": "hieu-then",
+    "section": "then-la-gi",
+    "summary": "Tìm hiểu Then trong đời sống tín ngưỡng, cộng đồng Tày, Nùng, Thái và dấu mốc ghi danh UNESCO.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "dinh-nghia",
+        "title": "Then là gì? Khi nghi lễ hòa quyện cùng nghệ thuật diễn xướng",
+        "level": 2
+      },
+      {
+        "id": "cong-dong",
+        "title": "Ba cộng đồng chủ thể, một mạch nguồn văn hóa chung",
+        "level": 2
+      },
+      {
+        "id": "vung-mien",
+        "title": "Cùng là Then, mỗi vùng đất một sắc thái",
+        "level": 2
+      },
+      {
+        "id": "lang-son",
+        "title": "Lạng Sơn - Trọng tâm bảo tồn với kho tàng làn điệu cổ giàu chiều sâu",
+        "level": 3
+      },
+      {
+        "id": "cao-bang",
+        "title": "Cao Bằng - Hai dòng âm hưởng Đông và Tây",
+        "level": 3
+      },
+      {
+        "id": "tuyen-quang",
+        "title": "Tuyên Quang - Tiếng “ới la, ới là” và sức sống từ các câu lạc bộ",
+        "level": 3
+      },
+      {
+        "id": "thai-nguyen",
+        "title": "Thái Nguyên - Dấu ấn Lẩu Then Định Hóa và nỗ lực đào tạo bài bản",
+        "level": 3
+      },
+      {
+        "id": "unesco",
+        "title": "Dấu mốc UNESCO 2019: Khi di sản vùng cao vươn ra thế giới",
+        "level": 2
+      },
+      {
+        "id": "giu-mach-nguon",
+        "title": "Giữ mạch nguồn Then chảy tiếp trong đời sống hôm nay",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "nguoi-thuc-hanh-then",
+        "alt": "Nghệ nhân hát Then và gảy đàn tính trong không gian cộng đồng",
+        "width": 1100,
+        "height": 733,
+        "credit": "Báo Văn hóa",
+        "source": "https://cdn.baovanhoa.vn/w3840/uploaded/images/2026/10/13/01a13379-8ad2-721f-a392-57ddbb113536.jpg"
+      },
+      {
+        "file": "xoc-nhac-trong-nghi-le",
+        "alt": "Chùm xóc nhạc trong một cuộc Then nghi lễ",
+        "width": 890,
+        "height": 593,
+        "credit": "Báo Ảnh Việt Nam",
+        "source": "https://imagevietnam.vnanet.vn/Upload/2020/2/7/07022020153123488-14_resize.jpg"
+      },
+      {
+        "file": "then-tay-nung-dong-bac",
+        "alt": "Nhóm thực hành Then của người Tày, Nùng ở Đông Bắc",
+        "width": 1440,
+        "height": 960,
+        "credit": "Báo Điện tử Chính phủ",
+        "source": "https://bcp.cdnchinhphu.vn/334894974524682240/2025/1/13/2-17367610618161707860273.jpg"
+      },
+      {
+        "file": "le-hoi-then-kin-pang",
+        "alt": "Lễ hội Then Kin Pang của đồng bào Thái trắng ở Tây Bắc",
+        "width": 1440,
+        "height": 920,
+        "credit": "Báo Văn hóa",
+        "source": "https://baovanhoa.vn/then-kin-pang-net-van-hoa-dac-sac-cua-nguoi-thai-84046.html"
+      },
+      {
+        "file": "lau-then-lang-son",
+        "alt": "Không gian thực hành Lẩu Then ở Lạng Sơn",
+        "width": 890,
+        "height": 890,
+        "credit": "Báo Ảnh Việt Nam",
+        "source": "https://vietnam.vnanet.vn/english/tin-tuc/the-unique-ritual-of-lau-then-275351.html"
+      },
+      {
+        "file": "ghi-danh-unesco",
+        "alt": "Đoàn Việt Nam tại kỳ họp UNESCO ghi danh Thực hành Then",
+        "width": 960,
+        "height": 642,
+        "credit": "Cục Di sản văn hóa",
+        "source": "https://toquoc.mediacdn.vn/2019/12/13/doan-1-15761895886412098989509.jpg"
+      },
+      {
+        "file": "truyen-day-then-tan-an",
+        "alt": "Nghệ nhân Hà Thị Chỉnh truyền dạy đàn tính cho thành viên nhỏ tuổi ở Tân An",
+        "width": 600,
+        "height": 454,
+        "credit": "Trịnh Bộ",
+        "source": "https://scov.gov.vn/upload/2005660/20210923/d2cf100a116ef2f650375f193c850e3320200406104323_bs_hat-then-_3_.jpg"
+      }
+    ],
+    "row": 2
+  },
+  {
+    "slug": "then-nghi-le-va-then-van-nghe",
+    "title": "Then nghi lễ và Then văn nghệ: Hai dòng chảy trong một di sản",
+    "category": "hieu-then",
+    "section": "then-la-gi",
+    "summary": "Hai hình thức Then với những mục đích, không gian thực hành và cách biểu diễn khác nhau.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "hai-hinh-thuc",
+        "title": "Cùng một tiếng đàn Tính, hai mục đích song hành",
+        "level": 2
+      },
+      {
+        "id": "then-nghi-le",
+        "title": "Then nghi lễ: Chỉnh thể tâm linh không thể tách rời",
+        "level": 2
+      },
+      {
+        "id": "then-van-nghe",
+        "title": "Then văn nghệ: Khi âm hưởng cổ bước vào nhịp sống đương đại",
+        "level": 2
+      },
+      {
+        "id": "then-tren-san-khau",
+        "title": "Cứ bước lên sân khấu là Then văn nghệ?",
+        "level": 2
+      },
+      {
+        "id": "hai-nhanh-song-hanh",
+        "title": "Hai nhánh chảy song hành nuôi dưỡng sức sống của Then",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "nguoi-thuc-hanh-ben-ban-le",
+        "alt": "Người thực hành Then cầm quạt bên không gian thờ",
+        "width": 750,
+        "height": 750,
+        "source": "https://www.facebook.com/share/p/1cMjgzpnw5/"
+      },
+      {
+        "file": "phan-biet-hai-hinh-thuc-then",
+        "alt": "Bìa bộ ảnh phân biệt hai hình thức Thực hành Then",
+        "width": 750,
+        "height": 750,
+        "source": "https://www.facebook.com/share/p/1cMjgzpnw5/"
+      },
+      {
+        "file": "the-then-nghi-le",
+        "alt": "Thẻ ảnh giới thiệu Then nghi lễ",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1cMjgzpnw5/"
+      },
+      {
+        "file": "thuc-hanh-then-nghi-le",
+        "alt": "Nghệ nhân mặc lễ phục, cầm đàn tính",
+        "width": 1200,
+        "height": 800,
+        "credit": "VOV",
+        "source": "https://ttdn.vn/Uploads/Images/2023/10/26/3/nguoitay1.jpg"
+      },
+      {
+        "file": "the-then-van-nghe",
+        "alt": "Thẻ ảnh giới thiệu Then văn nghệ",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1cMjgzpnw5/"
+      },
+      {
+        "file": "cau-then-viet-bac",
+        "alt": "Trình diễn Câu Then Việt Bắc tại phố cổ Hà Nội",
+        "width": 1440,
+        "height": 960,
+        "credit": "Tất Sơn",
+        "source": "https://scov.gov.vn/upload/2005660/20210923/a666e0b263330866a03af9ab4b2267d320200406%5C104108_bs_hat_then__2_.JPG"
+      },
+      {
+        "file": "trich-doan-then-tren-san-khau",
+        "alt": "Nghệ nhân trình diễn trích đoạn Then trên sân khấu",
+        "width": 1440,
+        "height": 960,
+        "source": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/15/1797319991467_anh-8.jpeg"
+      }
+    ],
+    "row": 3
+  },
+  {
+    "slug": "cac-nghi-le-then",
+    "title": "Các loại hình hát Then: Từ lời cầu an đầu xuân đến đại lễ cấp sắc",
+    "category": "hieu-then",
+    "section": "then-la-gi",
+    "summary": "Khám phá các nghi lễ cầu an, cầu mùa, chữa bệnh, cầu tự, kỳ yên và cấp sắc trong đời sống cộng đồng.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "moi-nghi-le",
+        "title": "Mỗi nghi lễ, một lời thỉnh cầu riêng biệt",
+        "level": 2
+      },
+      {
+        "id": "cau-an",
+        "title": "Then cầu an: Gửi ước vọng bình yên đầu năm",
+        "level": 2
+      },
+      {
+        "id": "cau-mua",
+        "title": "Then cầu mùa: Đối thoại với đất trời cho vụ mùa bội thu",
+        "level": 2
+      },
+      {
+        "id": "chua-benh",
+        "title": "Then chữa bệnh: Khi lời ca trở thành liệu pháp tinh thần",
+        "level": 2
+      },
+      {
+        "id": "cau-tu",
+        "title": "Then cầu tự: Gửi gắm mong ước sum vầy của gia đình",
+        "level": 2
+      },
+      {
+        "id": "cap-sac",
+        "title": "Then cấp sắc, thăng sắc: Đại lễ “lên bậc” của người giữ lửa Then",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "giai-ma-then-nghi-le-bia-trai",
+        "alt": "Nửa trái bìa bộ ảnh Giải mã nghi lễ Then",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1CyiYPwDM2/"
+      },
+      {
+        "file": "giai-ma-then-nghi-le-bia-phai",
+        "alt": "Nửa phải bìa bộ ảnh Giải mã nghi lễ Then",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1CyiYPwDM2/"
+      },
+      {
+        "file": "then-cau-an",
+        "alt": "Thẻ ảnh Then cầu an, còn gọi là Then kỳ yên ở một số nơi",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1CyiYPwDM2/"
+      },
+      {
+        "file": "then-cau-mua",
+        "alt": "Thẻ ảnh nghi lễ Then cầu mùa",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1CyiYPwDM2/"
+      },
+      {
+        "file": "then-chua-benh",
+        "alt": "Thẻ ảnh nghi lễ Then chữa bệnh",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1CyiYPwDM2/"
+      },
+      {
+        "file": "then-cau-tu",
+        "alt": "Thẻ ảnh nghi lễ Then cầu tự",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1CyiYPwDM2/"
+      },
+      {
+        "file": "then-cap-sac",
+        "alt": "Thẻ ảnh Then cấp sắc và thăng sắc",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1CyiYPwDM2/"
+      }
+    ],
+    "row": 4
+  },
+  {
+    "slug": "the-gioi-nhan-vat",
+    "title": "Thế giới nhân vật trong Thực hành Then: Ngọc Hoàng, thần linh và đoàn âm binh",
+    "category": "hieu-then",
+    "section": "the-gioi-nhan-vat",
+    "summary": "Khám phá ba Mường và các nhân vật, vị thần, lực lượng đồng hành trong hành trình của thầy Then.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "ba-tang-khong-gian",
+        "title": "Ba tầng không gian nơi các nhân vật hiện diện",
+        "level": 2
+      },
+      {
+        "id": "ngoc-hoang",
+        "title": "Ngọc Hoàng - Đấng tối cao nơi Mường Trời",
+        "level": 2
+      },
+      {
+        "id": "than-linh",
+        "title": "Hệ thống thần linh và những “cung cửa” dọc đường hành lễ",
+        "level": 2
+      },
+      {
+        "id": "am-binh",
+        "title": "Đoàn âm binh - Lực lượng đồng hành theo bước chân thầy Then",
+        "level": 2
+      },
+      {
+        "id": "nguon-tham-khao",
+        "title": "Nguồn tham khảo",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "bia-the-gioi-nhan-vat",
+        "alt": "Bìa bộ ảnh Khám phá thế giới nhân vật trong hát Then",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://scontent.fhan5-2.fna.fbcdn.net/v/t39.30808-6/922636135_122124295203497297_1405825177041244399_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s2048x2048&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=saagwX-BBzEQ7kNvwHkWTFJ&_nc_oc=AdqlMrYTUX08gCKk4AcCW4jvFNEusdecXgpLRYUpYHEHH7tYiwschsfrJBkMfU48NydknTci_eeLFQ1KD6XaJ6yu&_nc_zt=23&_nc_ht=scontent.fhan5-2.fna&_nc_gid=fTbbiMfGfgXJno4FItMNcQ&_nc_ss=7b3a8&oh=00_AQUiANM921kzknaWJ8gptm3KkciLAh8manxLYVzZvpydPA&oe=6B2D9396"
+      },
+      {
+        "file": "nhan-vat-ngoc-hoang",
+        "alt": "Thẻ nhân vật Ngọc Hoàng, người cai quản Mường Trời",
+        "width": 1440,
+        "height": 960,
+        "source": "https://scontent.fhan5-8.fna.fbcdn.net/v/t39.30808-6/920912951_122124295329497297_2579384231383554109_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s2048x1365&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wI3fpJQBttkQ7kNvwFEalrX&_nc_oc=AdpDrelUUfjz0kD9IRz6qDri_z-UanJzF7HCU5LVMCMF_cBf3A-Euy1XqrW5Z5I_EIFvMzxwWdqcXAcI6fqcUTUR&_nc_zt=23&_nc_ht=scontent.fhan5-8.fna&_nc_gid=q9VxiQ0QwcdAl-hQyxDWVw&_nc_ss=7b3a8&oh=00_AQWjJUwo9HZZ_OuEuNkdWPrvO82RzAHMMQm5q8kRFFYVOg&oe=6B2D6EF2"
+      },
+      {
+        "file": "nhan-vat-than-linh",
+        "alt": "Thẻ các vị thần linh trong thế giới Then",
+        "width": 1440,
+        "height": 960,
+        "source": "https://scontent.fhan5-2.fna.fbcdn.net/v/t39.30808-6/917285659_122124295485497297_9179549740129357617_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s2048x1365&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=pI5nlqzl3vkQ7kNvwEKgA1D&_nc_oc=AdoihaX1l9mbIUsuB2bdc6wAfx3U-PAfAszrsNHM4Lkf1kvdPWxc8bkwM9x8r4Fad9pjXhav8kFGR7IKNGC_z4HT&_nc_zt=23&_nc_ht=scontent.fhan5-2.fna&_nc_gid=zvE9B1OlF9iNuJrbld_KYg&_nc_ss=7b3a8&oh=00_AQWgk71wPW1rv873yw0JfmiOJL40b762kWzQhk1dP9v9GA&oe=6B2D8C31"
+      },
+      {
+        "file": "nhan-vat-doan-am-binh",
+        "alt": "Thẻ đoàn âm binh trong hành trình Then",
+        "width": 1440,
+        "height": 960,
+        "source": "https://scontent.fhan5-10.fna.fbcdn.net/v/t39.30808-6/915927472_122124295527497297_5654991033499916546_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s2048x1365&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Owneu-gU56QQ7kNvwEzB5JL&_nc_oc=Ador4TYD0eU8EwegnZLKLvAvlNkrW4FcoqFlDHl4fDE8k5L-9-2u9LHAgmiDXzGcfeL0BETHeR2EXuFcCMKFl0_r&_nc_zt=23&_nc_ht=scontent.fhan5-10.fna&_nc_gid=df6n4NLN4_IWvRaJazu5QQ&_nc_ss=7b3a8&oh=00_AQUpWwBNakpqkPFkzcyqze-8U6FlhEvzY8gS0Hw7BVJplA&oe=6B2D87A4"
+      }
+    ],
+    "row": 5
+  },
+  {
+    "slug": "hanh-trinh-len-muong-troi",
+    "title": "Khám phá hành trình đi Then lên Mường Trời của người Tày, Nùng, Thái",
+    "category": "hieu-then",
+    "section": "the-gioi-nhan-vat",
+    "summary": "Theo dấu đoàn quân Then từ Mường Đất, vượt qua các cung cửa để dâng lễ tại Mường Trời và hồi hương.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "hanh-trinh",
+        "title": "1. Hành trình đi Then lên Mường Trời là gì?",
+        "level": 2
+      },
+      {
+        "id": "muong-dat-muong-troi",
+        "title": "2. Quan niệm về Mường Đất và Mường Trời trong nghi lễ Then",
+        "level": 2
+      },
+      {
+        "id": "cac-chang",
+        "title": "3. Các chặng chính trong hành trình đi Then lên Mường Trời",
+        "level": 2
+      },
+      {
+        "id": "khoi-hanh",
+        "title": "3.1. Khởi hành và báo cáo",
+        "level": 3
+      },
+      {
+        "id": "vuot-chuong-ngai",
+        "title": "3.2. Vượt chướng ngại, đi qua các bản Mường Trời",
+        "level": 3
+      },
+      {
+        "id": "nghi-cua-quan",
+        "title": "3.3. Nghỉ ở cửa quan",
+        "level": 3
+      },
+      {
+        "id": "dang-le",
+        "title": "3.4. Dâng lễ ở cửa cao nhất",
+        "level": 3
+      },
+      {
+        "id": "hoi-huong",
+        "title": "3.5. Hồi hương về Mường Đất",
+        "level": 3
+      }
+    ],
+    "photos": [
+      {
+        "file": "hanh-trinh-muong-troi-nghi-le",
+        "alt": "Hai người thực hành Then trong không gian lễ",
+        "width": 1440,
+        "height": 960,
+        "source": "https://danviet.ex-cdn.com/files/f1/296231569849192448/2021/5/12/su-phu-16208150967041162593156.jpg"
+      },
+      {
+        "file": "hanh-trinh-muong-dat",
+        "alt": "Thực hành Then trong nhà, có người hát và người gảy đàn",
+        "width": 800,
+        "height": 534,
+        "source": "https://dsvh.gov.vn/ckfinder/userfiles/images/Thuc%20hanh%20Then%20tro%20thanh%20DSVH%20PVT%20dai%20dien%20cua%20nhan%20loai%203.jpg"
+      },
+      {
+        "file": "hanh-trinh-khoi-hanh",
+        "alt": "Chuẩn bị lễ vật và trình báo trước khi khởi hành",
+        "width": 1440,
+        "height": 960,
+        "source": "https://danviet.ex-cdn.com/files/f1/296231569849192448/2021/5/9/pb240107-1620550267454883726711.jpg"
+      },
+      {
+        "file": "dieu-then-muong-troi",
+        "alt": "Nhóm biểu diễn điệu Then Mường Trời",
+        "width": 703,
+        "height": 436,
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGI8QCYglElIRvIEoYNEx-J-24D5gYVtQXr9MfA8wQo26P0zoSIC_EWfI&s=10"
+      },
+      {
+        "file": "hanh-trinh-dang-le",
+        "alt": "Thầy Then dâng lễ trong không gian nghi lễ",
+        "width": 1440,
+        "height": 961,
+        "source": "https://tapchinuoc.qltns.mediacdn.vn/428507764633956352/2022/5/18/1-16528427030461200420.jpg"
+      },
+      {
+        "file": "hanh-trinh-hoi-huong",
+        "alt": "Đội hát Then và đàn tính biểu diễn trước thác nước",
+        "width": 1200,
+        "height": 772,
+        "source": "https://suckhoeviet.org.vn/stores/news_dataimages/vananh/102023/19/14/6-mang-non-35774513120231014225204995586020231019140235.0291240.jpg"
+      }
+    ],
+    "row": 6
+  },
+  {
+    "slug": "then-co-phai-la-me-tin",
+    "title": "Then có phải là mê tín dị đoan? Hiểu đúng về tín ngưỡng Then",
+    "category": "hieu-then",
+    "section": "hieu-lam-thuong-gap",
+    "summary": "Tìm hiểu giá trị tín ngưỡng, nghệ thuật và sự khác biệt giữa thực hành Then với mê tín dị đoan.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "tin-nguong-then",
+        "title": "1. Then có phải là mê tín dị đoan không?",
+        "level": 2
+      },
+      {
+        "id": "vi-sao-de-hieu-lam",
+        "title": "2. Vì sao then dễ bị nhầm là mê tín?",
+        "level": 2
+      },
+      {
+        "id": "mau-sac-tam-linh",
+        "title": "2.1. Nghi lễ Then mang màu sắc tâm linh và huyền bí",
+        "level": 3
+      },
+      {
+        "id": "dinh-kien",
+        "title": "2.2. Những định kiến hình thành từ cách nhìn nhận trong quá khứ",
+        "level": 3
+      },
+      {
+        "id": "quan-niem-chua-benh",
+        "title": "2.3. Quan niệm chữa bệnh bằng nghi lễ trong đời sống truyền thống",
+        "level": 3
+      },
+      {
+        "id": "loi-dung-tin-nguong",
+        "title": "2.4. Sự biến tướng và lợi dụng tín ngưỡng để trục lợi",
+        "level": 3
+      },
+      {
+        "id": "so-sanh",
+        "title": "3. Điểm khác biệt giữa Then và mê tín dị đoạn",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "faq-dien-xuong-then",
+        "alt": "Người thực hành Then cùng các nghệ nhân trên sân khấu",
+        "width": 1440,
+        "height": 1030,
+        "source": "https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/283/2026/03/25031849/vietnamese-woman-performing-hat-then.jpg"
+      },
+      {
+        "file": "faq-dao-cu-nghi-le",
+        "alt": "Các nghệ nhân hát và chơi nhạc cụ trong lễ phục",
+        "width": 960,
+        "height": 640,
+        "source": "https://icdn.dantri.com.vn/thumb_w/960/2017/hat-then-2-1490580802864.jpg"
+      },
+      {
+        "file": "faq-dang-le",
+        "alt": "Tái hiện không gian dâng lễ trong Then",
+        "width": 1440,
+        "height": 960,
+        "source": "https://scov.gov.vn/upload/2005660/20210923/c230a0e56d91fdc39fe95d46d07e63f2104108_bs_hat_then__2_.JPG"
+      },
+      {
+        "file": "faq-nghi-le-then",
+        "alt": "Các nghệ nhân trình hiện nghi lễ Then",
+        "width": 1078,
+        "height": 733,
+        "source": "https://media-cdn-v2.laodong.vn/Storage/NewsPortal/2022/9/2/1088203/Z3677913247142_C6390.jpg"
+      },
+      {
+        "file": "faq-lau-then",
+        "alt": "Thầy Then gảy đàn và hát lời Then truyền khẩu trong nghi lễ",
+        "width": 1200,
+        "height": 800,
+        "source": "https://vov2.vov.vn/sites/default/files/styles/large/public/2023-01/lau_then.jpg"
+      },
+      {
+        "file": "faq-nghe-nhan-dan-tinh",
+        "alt": "Người thực hành Then cầm đàn tính ngoài trời",
+        "width": 750,
+        "height": 482,
+        "source": "https://www.hoilhpn.org.vn/documents/1809139/0/CLB+hatthen+Tnguyen+1.jpg/9a217b39-4407-4539-8728-a7f5bf991bc1"
+      }
+    ],
+    "row": 7
+  },
+  {
+    "slug": "nguoi-tre-nghe-then",
+    "title": "“Chỉ người lớn tuổi mới nghe Then”: Đúng một nửa, hay đã quá cũ?",
+    "category": "hieu-then",
+    "section": "hieu-lam-thuong-gap",
+    "summary": "Từ sân trường, câu lạc bộ đến bảo tàng, mạng xã hội và âm nhạc đương đại, người trẻ đang tiếp cận Then theo nhiều cách.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "dinh-kien-the-he",
+        "title": "Vì sao nhiều người vẫn nghĩ Then chỉ dành cho thế hệ trước?",
+        "level": 2
+      },
+      {
+        "id": "san-truong",
+        "title": "Từ sân trường vùng cao đến màn đồng diễn nghìn người",
+        "level": 2
+      },
+      {
+        "id": "sinh-vien",
+        "title": "Khi sinh viên đưa tiếng đàn Tính lên mạng xã hội và bảo tàng",
+        "level": 2
+      },
+      {
+        "id": "am-nhac-duong-dai",
+        "title": "Khi âm hưởng Then bước lên sân khấu giải trí, điện ảnh và nhạc đương đại",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "faq-truyen-day-tre",
+        "alt": "Nghệ nhân hướng dẫn một em nhỏ chơi đàn tính",
+        "width": 1200,
+        "height": 675,
+        "credit": "VOV",
+        "source": "https://media.vov.vn/sites/default/files/styles/large_watermark/public/2026-04/hat_then_5.jpg"
+      },
+      {
+        "file": "faq-then-truong-hoc",
+        "alt": "Tiết mục đàn tính và hát Then tại trường học",
+        "width": 870,
+        "height": 652,
+        "credit": "Quân đội Nhân dân",
+        "source": "https://file3.qdnd.vn/data/images/0/2025/01/04/upload_2201/tr6.jpg?dpi=150&quality=100&w=870"
+      },
+      {
+        "file": "faq-then-mang-xa-hoi",
+        "alt": "Ảnh chụp các video hát Then trên mạng xã hội",
+        "width": 1440,
+        "height": 810,
+        "credit": "Gieo Then",
+        "source": "https://docs.google.com/document/d/1FsHNWpDCpA4DtRE7kN6By31ZaXrwMNG0rx4H8p3lXtM/edit?tab=t.0"
+      },
+      {
+        "file": "faq-trai-nghiem-gieo-then",
+        "alt": "Buổi trải nghiệm Theo dấu Then của nhóm Gieo Then",
+        "width": 1440,
+        "height": 810,
+        "credit": "Gieo Then",
+        "source": "https://cdn.nhandan.vn/images/VqveYOmkEU50nmhuEsPJeK3oDs-G97c5Yxr5w2aItHMLzo71SVXHakgg_odlo2SvxuIXwgYD_XOCAkaOSvI3N1gAn4rD9nk5Sga8xdg5snociUAck8LpH86hqQjoDf5j/939721108-122115929631525139-5570620670874401780-n-6926.jpg.avif"
+      },
+      {
+        "file": "faq-then-san-khau-can",
+        "alt": "Nghệ sĩ trẻ biểu diễn với đàn tính trên sân khấu",
+        "width": 1080,
+        "height": 810,
+        "credit": "Harper’s Bazaar Việt Nam",
+        "source": "https://bazaarvietnam.vn/wp-content/uploads/2026/09/bzvn-hoang-dung-chong-gai-lien-minh-tich-tich-tinh-tang-5.jpg"
+      },
+      {
+        "file": "faq-then-san-khau-toan-canh",
+        "alt": "Toàn cảnh tiết mục âm nhạc đương đại có đàn tính",
+        "width": 1440,
+        "height": 960,
+        "credit": "Harper’s Bazaar Việt Nam",
+        "source": "https://bazaarvietnam.vn/wp-content/uploads/2026/09/bzvn-hoang-dung-chong-gai-lien-minh-tich-tich-tinh-tang-1.jpg"
+      }
+    ],
+    "row": 8
+  },
+  {
+    "slug": "thay-then-can-nhung-gi",
+    "title": "Thầy Then chỉ cần hát hay là đủ? Đằng sau giọng ca là cả một “người giữ lửa” đa năng",
+    "category": "hieu-then",
+    "section": "hieu-lam-thuong-gap",
+    "summary": "Những kỹ năng biểu diễn, tri thức nghi lễ và phẩm chất cần có của người thực hành Then.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "vai-tro-thay-then",
+        "title": "Vì sao nhiều người dễ nhầm thầy Then với “ca sĩ dân gian”?",
+        "level": 2
+      },
+      {
+        "id": "nam-nang-luc",
+        "title": "Năm năng lực đằng sau giọng hát của một thầy Then",
+        "level": 2
+      },
+      {
+        "id": "bieu-dien",
+        "title": "1. Biểu diễn tổng hợp: miệng hát, tay đàn, nhịp xóc nhạc không rời nhau",
+        "level": 3
+      },
+      {
+        "id": "tri-nho-va-chu-nom",
+        "title": "2. “Bộ nhớ sống” với hàng nghìn câu hát và chữ Nôm Tày",
+        "level": 3
+      },
+      {
+        "id": "nghi-thuc",
+        "title": "3. Am hiểu nghi thức, lễ vật và năng lực điều phối cuộc lễ",
+        "level": 3
+      },
+      {
+        "id": "diem-tua-tinh-than",
+        "title": "4. Điểm tựa tinh thần của gia chủ và cộng đồng",
+        "level": 3
+      },
+      {
+        "id": "dao-duc",
+        "title": "5. Phẩm chất đạo đức và kỷ luật kiêng kỵ nghiêm ngặt",
+        "level": 3
+      },
+      {
+        "id": "tam-su-va-cap-sac",
+        "title": "Không phải hát hay là tự động thành thầy Then: Hành trình “tầm sư” và cấp sắc",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "faq-thay-then-le-phuc",
+        "alt": "Thầy Then trong lễ phục và mũ nghi lễ",
+        "width": 1200,
+        "height": 800,
+        "credit": "VOV",
+        "source": "https://media.vov.vn/sites/default/files/styles/large_watermark/public/2023-10/mu_cua_nghe_nhan_co_15_dai_lua_tuong_trung_cho_15_bac_ma_thay_then_da_dat_toi.jpg"
+      },
+      {
+        "file": "faq-sach-nom-tay",
+        "alt": "Nghệ nhân Đỗ Trung Huyền và bộ sách cổ chữ Nôm Tày",
+        "width": 1200,
+        "height": 800,
+        "credit": "Báo Tuyên Quang",
+        "source": "https://cdn.baotuyenquang.com.vn/w2000/4028eaa4679b32c401679c0c74382a7e/072026/1782778676_mg_9898_20260703233457.jpg"
+      },
+      {
+        "file": "faq-khong-gian-thuc-hanh",
+        "alt": "Không gian thực hành Then với thầy Then và gia chủ",
+        "width": 1200,
+        "height": 858,
+        "credit": "Đại đoàn kết",
+        "source": "https://cdn.daidoanket.vn/w1200/uploaded/images/2026/04/18/f27ef6c3-4cda-4065-b4fc-60d87e8f58ce.jpg.avif"
+      },
+      {
+        "file": "faq-lau-then-cap-sac",
+        "alt": "Người học và các thầy Then trong nghi lễ Lẩu Then",
+        "width": 1200,
+        "height": 799,
+        "credit": "Đại đoàn kết",
+        "source": "https://cdn.daidoanket.vn/w1200/uploaded/images/2025/09/08/dd4950ba-5489-4582-8134-3dcda82e8876.jpg"
+      }
+    ],
+    "row": 9
+  },
+  {
+    "slug": "loi-then-tho-ca-va-ke-chuyen",
+    "title": "Đằng sau những câu hát Then: Khi thơ ca bước ra khỏi trang giấy",
+    "category": "nghe-then",
+    "section": "loi-then",
+    "summary": "Lời Then là thơ ca dân gian, được hát lên, kể chuyện và hòa cùng tiếng đàn Tính trong đời sống cộng đồng.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "the-tho",
+        "title": "Vẻ đẹp của thể thơ dân tộc và ngôn từ mộc mạc",
+        "level": 2
+      },
+      {
+        "id": "truong-ca",
+        "title": "Những \"trường ca\" trải dài từ cõi Trời đến bản mường",
+        "level": 2
+      },
+      {
+        "id": "am-nhac-va-dien-xuong",
+        "title": "Khi lời thơ \"sống\" trong âm nhạc và diễn xướng",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "loi-then-tho-ca",
+        "alt": "Nghệ nhân cầm đàn Tính trong lễ hội văn hóa",
+        "width": 800,
+        "height": 533,
+        "credit": "internet"
+      },
+      {
+        "file": "loi-then-dien-xuong",
+        "alt": "Một nhóm nghệ nhân cùng đàn Tính trong không gian cộng đồng",
+        "width": 1440,
+        "height": 960,
+        "credit": "Internet"
+      }
+    ],
+    "row": 10
+  },
+  {
+    "slug": "loi-then-duoc-ghi-lai-bang-gi",
+    "title": "Lời Then được ghi lại bằng gì? Hành trình giữ di sản Tày, Nùng, Thái",
+    "category": "nghe-then",
+    "section": "loi-then",
+    "summary": "Theo dõi cách lời Then được trao truyền, ghi chép bằng chữ cổ, ký âm và lưu giữ bằng tư liệu số.",
+    "cover": 1,
+    "headings": [
+      {
+        "id": "truyen-khau",
+        "title": "1. Truyền khẩu",
+        "level": 2
+      },
+      {
+        "id": "chu-nom",
+        "title": "2. Chữ Nôm (văn bản cổ)",
+        "level": 2
+      },
+      {
+        "id": "chu-quoc-ngu",
+        "title": "3. Chữ Quốc ngữ và ký âm hiện đại",
+        "level": 2
+      },
+      {
+        "id": "so-hoa",
+        "title": "4. Ghi âm, ghi hình và số hóa",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "faq-lau-then",
+        "alt": "Thầy Then gảy đàn và hát lời Then truyền khẩu trong nghi lễ",
+        "width": 1200,
+        "height": 800,
+        "source": "https://vov2.vov.vn/sites/default/files/styles/large/public/2023-01/lau_then.jpg"
+      },
+      {
+        "file": "loi-then-chu-nom",
+        "alt": "Văn bản chữ Nôm ghi chép lời Then trên giấy bản",
+        "width": 1024,
+        "height": 768,
+        "source": "https://media.baocaobang.vn/upload/image/201408/medium/13071_chunom.JPG"
+      },
+      {
+        "file": "sach-hat-then",
+        "alt": "Sách Hát Then các dân tộc Tày, Nùng, Thái Việt Nam",
+        "width": 1200,
+        "height": 675,
+        "source": "https://photo.znews.vn/w1210/Uploaded/mdf_fedrei/2020_10_02/sachhay1_zing.jpg"
+      },
+      {
+        "file": "minh-hoa-so-hoa-tu-lieu",
+        "alt": "Hình minh họa việc số hóa và lưu trữ tư liệu",
+        "width": 800,
+        "height": 500,
+        "source": "https://image.luatvietnam.vn/uploaded/twebp/images/original/2023/12/12/so-hoa-la-gi_1212152622.png"
+      }
+    ],
+    "row": 11
+  },
+  {
+    "slug": "cau-tao-dan-tinh-tau",
+    "title": "Giải mã cấu tạo của đàn tính tẩu",
+    "category": "nghe-then",
+    "section": "dan-tinh-va-nhac-cu",
+    "summary": "Tìm hiểu bầu vang, cần đàn, đầu đàn, dây đàn và những chi tiết tạo nên âm sắc đàn Tính.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "bau-vang",
+        "title": "1. Bầu vang",
+        "level": 2
+      },
+      {
+        "id": "can-dan",
+        "title": "2. Cần đàn",
+        "level": 2
+      },
+      {
+        "id": "dau-dan",
+        "title": "3. Đầu đàn",
+        "level": 2
+      },
+      {
+        "id": "day-dan",
+        "title": "4. Dây đàn",
+        "level": 2
+      },
+      {
+        "id": "hoan-thien",
+        "title": "5. Chi tiết hoàn thiện",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "cau-tao-bau-va-mat-dan",
+        "alt": "Cận cảnh bầu vang và mặt gỗ của đàn tính",
+        "width": 1200,
+        "height": 900,
+        "source": "https://i.ex-cdn.com/nongnghiepmoitruong.vn/files/content/2026/03/28/img_2650-1-194236_475-203501.jpg"
+      },
+      {
+        "file": "cau-tao-can-dan",
+        "alt": "Nghệ nhân cầm đàn tính để thấy chiều dài của cần đàn",
+        "width": 800,
+        "height": 533,
+        "source": "https://media-cdn-v2.laodong.vn/storage/newsportal/2023/10/7/1251333/Hat-Then-429-03.jpg"
+      },
+      {
+        "file": "cau-tao-chot-dan",
+        "alt": "Cận cảnh đầu cần và các chốt lên dây đàn tính",
+        "width": 1080,
+        "height": 1440,
+        "source": "https://phongvans.com/?attachment_id=33305"
+      },
+      {
+        "file": "cau-tao-day-dan",
+        "alt": "Đàn tính nhìn từ mặt bầu, với dây đàn và ngựa đàn",
+        "width": 1000,
+        "height": 1000,
+        "source": "https://product.hstatic.net/200000903353/product/5_9734cb764a22418c92c22d95d63f9d70_master.jpg"
+      },
+      {
+        "file": "cau-tao-tua-chi",
+        "alt": "Nghệ nhân chơi đàn tính có tua chỉ màu trang trí",
+        "width": 1020,
+        "height": 629,
+        "source": "https://cdnphoto.dantri.com.vn/qxR9n9XTZQzY4QsWj_Ugz6-SCm8=/thumb_w/1020/2022/11/19/doc-dao-cach-che-tac-dan-tinh-tu-qua-bau-cua-nguoi-tay-o-cao-bang-2docx-1668827568147.png"
+      }
+    ],
+    "row": 12
+  },
+  {
+    "slug": "su-tich-cay-dan-tinh",
+    "title": "Hé lộ sự tích cây đàn tính tẩu qua những dị bản dân gian",
+    "category": "nghe-then",
+    "section": "dan-tinh-va-nhac-cu",
+    "summary": "Các dị bản dân gian của người Tày ở Hà Giang, Quảng Ninh và người Thái kể về sự ra đời của cây đàn Tính.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "ha-giang",
+        "title": "1. Truyền thuyết của người Tày ở Hà Giang",
+        "level": 2
+      },
+      {
+        "id": "quang-ninh",
+        "title": "2. Truyền thuyết của người Tày ở Quảng Ninh",
+        "level": 2
+      },
+      {
+        "id": "nguoi-thai",
+        "title": "3. Truyền thuyết của người Thái",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "su-tich-che-tac-dan-tinh",
+        "alt": "Nghệ nhân và những bầu đàn tính đang được chế tác",
+        "width": 1440,
+        "height": 960,
+        "source": "https://media-cdn-v2.laodong.vn/Storage/NewsPortal/2023/1/24/1141055/IMG_3740-1.JPG"
+      },
+      {
+        "file": "su-tich-dan-tinh-hai-day",
+        "alt": "Nghệ nhân cộng đồng Tày cùng đàn tính",
+        "width": 1440,
+        "height": 960,
+        "source": "https://bcp.cdnchinhphu.vn/334894974524682240/2025/1/13/2-17367610618161707860273.jpg"
+      },
+      {
+        "file": "su-tich-dan-tinh-nguoi-thai",
+        "alt": "Tiếng đàn tính trong sinh hoạt của người Thái",
+        "width": 800,
+        "height": 450,
+        "source": "https://media.tapchimythuat.vn/2025/12/image-3.jpg"
+      }
+    ],
+    "row": 13
+  },
+  {
+    "slug": "xoc-nhac-va-quat",
+    "title": "Chùm xóc nhạc và quạt trong nghệ thuật Then: Cấu tạo và vai trò",
+    "category": "nghe-then",
+    "section": "dan-tinh-va-nhac-cu",
+    "summary": "Khám phá cấu tạo, vai trò giữ nhịp và ngôn ngữ chuyển động của chùm xóc nhạc và chiếc quạt.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "xoc-nhac",
+        "title": "1. Chùm xóc nhạc (nhạc sóc)",
+        "level": 2
+      },
+      {
+        "id": "quat",
+        "title": "2. Quạt trong diễn xướng và nghi lễ",
+        "level": 2
+      },
+      {
+        "id": "ket-hop",
+        "title": "3. Sự kết hợp giữa chùm xóc nhạc và quạt trong múa Chầu",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "chum-xoc-nhac",
+        "alt": "Cận cảnh chùm xóc nhạc bằng kim loại",
+        "width": 1200,
+        "height": 900,
+        "source": "https://i.ex-cdn.com/nongnghiepmoitruong.vn/files/content/2026/10/21/1792430549604_2999997443478331572_2999997443478331572_8b0cd9bda89e2daad9ccd86ae2444b1b-080550_660-111751.jpg"
+      },
+      {
+        "file": "quat-nan-trong-mua-chau",
+        "alt": "Đội múa Chầu cầm quạt nan màu đỏ và trắng",
+        "width": 1280,
+        "height": 853,
+        "source": "https://media-cdn-v2.laodong.vn/storage/newsportal/2024/11/17/1422827/Dieu-12_11Zon.jpg"
+      },
+      {
+        "file": "nghe-nhan-mua-quat-va-hat-then",
+        "alt": "Nghệ nhân kết hợp múa quạt và đàn tính trong diễn xướng Then",
+        "width": 1000,
+        "height": 562,
+        "source": "https://beemedic.vn/wp-content/uploads/2025/08/hat-then3.jpg"
+      }
+    ],
+    "row": 14
+  },
+  {
+    "slug": "mua-chau-va-mua-sluong",
+    "title": "Múa Chầu và múa Sluông: Hai sắc thái chuyển động trong diễn xướng Then",
+    "category": "nghe-then",
+    "section": "mua-va-trang-phuc",
+    "summary": "Hai điệu múa với sắc thái trang nghiêm, khoan thai và khỏe khoắn trong không gian diễn xướng Then.",
+    "cover": 2,
+    "headings": [
+      {
+        "id": "hinh-the",
+        "title": "Khi hình thể song hành cùng lời ca và tiếng đàn Tính",
+        "level": 2
+      },
+      {
+        "id": "mua-chau",
+        "title": "Múa Chầu: Nét khoan thai, trang nghiêm hướng về cõi linh thiêng",
+        "level": 2
+      },
+      {
+        "id": "mua-sluong",
+        "title": "Múa Sluông: Nhịp điệu khỏe khoắn từ hành trình lao động và tạ ơn",
+        "level": 2
+      },
+      {
+        "id": "video-mua-chau",
+        "title": "Video Múa Chầu",
+        "level": 3
+      },
+      {
+        "id": "video-mua-sluong",
+        "title": "Video Múa Sluông",
+        "level": 3
+      }
+    ],
+    "photos": [
+      {
+        "file": "the-mua-chau",
+        "alt": "Thẻ ảnh giới thiệu múa Chầu",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1ADS27gW9t/"
+      },
+      {
+        "file": "the-mua-sluong",
+        "alt": "Thẻ ảnh giới thiệu múa Sluông",
+        "width": 1440,
+        "height": 1440,
+        "source": "https://www.facebook.com/share/p/1ADS27gW9t/"
+      },
+      {
+        "file": "dao-cu-trong-mua-then",
+        "alt": "Quạt hồng trong một tiết mục diễn xướng Then",
+        "width": 1440,
+        "height": 931,
+        "credit": "Báo Văn hóa",
+        "source": "https://cdn.baovanhoa.vn/w1600/uploaded/images/2026/10/15/01a13ec0-729b-7175-acd2-599b42daf704.jpg.avif"
+      },
+      {
+        "file": "mua-chau-xu-lang",
+        "alt": "Nghệ nhân cầm đàn tính trong đoàn trình diễn múa Chầu xứ Lạng",
+        "width": 1440,
+        "height": 960,
+        "credit": "Quốc Đạt, Báo Nhân Dân",
+        "source": "https://nhandan.vn/anh-dac-sac-dieu-mua-chau-then-xu-lang-post1005065.html"
+      },
+      {
+        "file": "doan-trinh-dien-mua-chau",
+        "alt": "Đoàn trình diễn múa Chầu trên đường phố",
+        "width": 1440,
+        "height": 960,
+        "credit": "Quốc Đạt, Báo Nhân Dân",
+        "source": "https://nhandan.vn/anh-dac-sac-dieu-mua-chau-then-xu-lang-post1005065.html"
+      },
+      {
+        "file": "mua-chau-the-he-tre",
+        "alt": "Người trẻ tham gia trình diễn múa Chầu Then",
+        "width": 1440,
+        "height": 960,
+        "credit": "Quốc Đạt, Báo Nhân Dân",
+        "source": "https://nhandan.vn/anh-dac-sac-dieu-mua-chau-then-xu-lang-post1005065.html"
+      },
+      {
+        "file": "trinh-dien-mua-sluong",
+        "alt": "Đội hình trình diễn múa Sluông ngoài trời",
+        "width": 720,
+        "height": 480,
+        "credit": "VTC News",
+        "source": "https://cdn-i.vtcnews.vn/resize/th/upload/2026/11/24/t1-16165037.jpg"
+      }
+    ],
+    "row": 15
+  },
+  {
+    "slug": "trang-phuc-tay-nung-thai",
+    "title": "Trang phục Tày, Nùng, Thái có gì khác nhau? Giải mã chi tiết",
+    "category": "nghe-then",
+    "section": "mua-va-trang-phuc",
+    "summary": "Đối chiếu trang phục truyền thống Tày, Nùng và Thái qua kiểu áo, khăn đội đầu, thắt lưng và họa tiết.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "trang-phuc-tay",
+        "title": "1. Trang phục dân tộc Tày",
+        "level": 2
+      },
+      {
+        "id": "nu-tay",
+        "title": "1 - Trang phục nữ",
+        "level": 3
+      },
+      {
+        "id": "nam-tay",
+        "title": "2 - Trang phục nam",
+        "level": 3
+      },
+      {
+        "id": "trang-phuc-nung",
+        "title": "2. Trang phục dân tộc Nùng",
+        "level": 2
+      },
+      {
+        "id": "nu-nung",
+        "title": "1 - Trang phục nữ",
+        "level": 3
+      },
+      {
+        "id": "nam-nung",
+        "title": "2 - Trang phục nam",
+        "level": 3
+      },
+      {
+        "id": "trang-phuc-thai",
+        "title": "3. Trang phục dân tộc Thái",
+        "level": 2
+      },
+      {
+        "id": "nu-thai",
+        "title": "1 - Trang phục nữ",
+        "level": 3
+      },
+      {
+        "id": "nam-thai",
+        "title": "2 - Trang phục nam",
+        "level": 3
+      }
+    ],
+    "photos": [
+      {
+        "file": "trang-phuc-nu-tay",
+        "alt": "Trang phục truyền thống nữ Tày với áo chàm và trang sức bạc",
+        "width": 709,
+        "height": 434,
+        "source": "https://media.baocaobang.vn/upload/image/202504/medium/135381_trang_phuc_phu_nu_dan_toc_tay_16553609.jpg"
+      },
+      {
+        "file": "trang-phuc-nam-tay",
+        "alt": "Trang phục truyền thống người Tày, có áo chàm cổ đứng của nam giới",
+        "width": 800,
+        "height": 600,
+        "source": "https://onoff.vn/blog/wp-content/uploads/2026/08/trang-phuc-dan-toc-tay-2.jpg"
+      },
+      {
+        "file": "trang-phuc-nu-nung",
+        "alt": "Trang phục nữ Nùng với áo chàm phối vải và khăn đội đầu",
+        "width": 800,
+        "height": 600,
+        "source": "https://onoff.vn/blog/wp-content/uploads/2026/09/khai-quat-ve-trang-phuc-dan-toc-nung.jpg"
+      },
+      {
+        "file": "trang-phuc-nam-nung",
+        "alt": "Trang phục nam Nùng sắc chàm",
+        "width": 800,
+        "height": 600,
+        "source": "https://onoff.vn/blog/wp-content/uploads/2026/09/ao-dan-toc-nung-nam.jpg"
+      },
+      {
+        "file": "trang-phuc-nu-thai",
+        "alt": "Trang phục nữ Thái với áo cóm và khăn Piêu",
+        "width": 800,
+        "height": 600,
+        "source": "https://canifa.com/blog/wp-content/uploads/2026/04/trang-phuc-dan-toc-thai.jpg"
+      },
+      {
+        "file": "trang-phuc-nam-nu-thai",
+        "alt": "Trang phục nam và nữ Thái với họa tiết thổ cẩm",
+        "width": 800,
+        "height": 600,
+        "source": "https://canifa.com/blog/wp-content/uploads/2026/04/trang-phuc-dan-toc-thai-tai-viet-nam.jpg"
+      }
+    ],
+    "row": 16
+  },
+  {
+    "slug": "nguoi-giu-lua-cho-tung-nhip-then",
+    "title": "Người giữ lửa cho từng nhịp Then",
+    "category": "gap-then",
+    "section": "thay-then",
+    "summary": "Hành trình rèn luyện kỹ thuật, tích lũy vốn sống và trao truyền giá trị văn hóa của những người giữ lửa Then.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "ky-thuat",
+        "title": "Khắt khe từ cách nhả chữ đến nhịp phách",
+        "level": 2
+      },
+      {
+        "id": "von-song",
+        "title": "Vốn sống và chiều sâu văn hóa là nền tảng",
+        "level": 2
+      },
+      {
+        "id": "trao-truyen",
+        "title": "Hơn cả người trình diễn: Người trao truyền lẽ sống",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "nguoi-giu-lua-then",
+        "alt": "Đội người thực hành Then cầm đàn Tính trước phong cảnh vùng cao",
+        "width": 800,
+        "height": 412,
+        "credit": "Internet"
+      },
+      {
+        "file": "nguoi-thuc-hanh-then-van-hoa",
+        "alt": "Nghệ nhân gảy đàn Tính trong trang phục truyền thống",
+        "width": 960,
+        "height": 672,
+        "credit": "Báo Dân trí"
+      }
+    ],
+    "row": 17
+  },
+  {
+    "slug": "phia-sau-tieng-dan-tinh",
+    "title": "Phía sau tiếng đàn Tính: Từ quả bầu khô đến thanh âm Mường Trời",
+    "category": "gap-then",
+    "section": "nghe-nhan-lam-dan",
+    "summary": "Từ việc tuyển chọn quả bầu và các loại gỗ đến chế tác, lắp dây và điều chỉnh tiếng đàn, nghề làm đàn Tính đòi hỏi sự kiên nhẫn và kinh nghiệm.",
+    "cover": 1,
+    "headings": [
+      {
+        "id": "bau-dan",
+        "title": "Từ quả bầu nậm đến chiếc hộp cộng hưởng \"biết thở\"",
+        "level": 2
+      },
+      {
+        "id": "can-dan",
+        "title": "\"Đo ni đóng giày\" phần cần đàn và gửi gắm tâm linh",
+        "level": 2
+      },
+      {
+        "id": "chi-tiet",
+        "title": "Những chi tiết nhỏ quyết định \"chất giọng\"",
+        "level": 2
+      },
+      {
+        "id": "nghe-thu-cong",
+        "title": "Khoảng lặng sau những cây đàn thủ công",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "nghe-nhan-lua-go",
+        "alt": "Nghệ nhân chơi đàn Tính có tua chỉ màu",
+        "width": 1020,
+        "height": 629,
+        "credit": "Báo Dân trí"
+      },
+      {
+        "file": "nghe-nhan-che-tac-dan",
+        "alt": "Người thợ đang chế tác một cây đàn Tính",
+        "width": 1377,
+        "height": 778
+      }
+    ],
+    "row": 18
+  },
+  {
+    "slug": "recap-talkshow-then-mach-luu-thanh",
+    "title": "“Then Mạch Lưu Thanh”: Khi người trẻ tìm cách giữ hồn cho di sản 7 năm UNESCO",
+    "category": "cung-then-luu-thanh",
+    "section": "talkshow-va-trai-nghiem",
+    "summary": "Nhìn lại sự kiện trải nghiệm văn hóa và talkshow Then Mạch Lưu Thanh ngày 13/12/2026 tại Hà Nội.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "giai-ma",
+        "title": "Giải mã chữ “Then” từ góc nhìn văn hóa",
+        "level": 2
+      },
+      {
+        "id": "lam-moi",
+        "title": "Ranh giới giữa làm mới và biến dạng",
+        "level": 2
+      },
+      {
+        "id": "lo-trinh-gen-z",
+        "title": "Lộ trình nào để Gen Z không “bỏ cuộc giữa chừng”?",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "talkshow-then-mach-luu-thanh",
+        "alt": "Các khách mời tại talkshow Then Mạch Lưu Thanh",
+        "width": 1440,
+        "height": 960,
+        "credit": "BTC"
+      },
+      {
+        "file": "talkshow-khan-gia",
+        "alt": "Khán giả tham dự talkshow Then Mạch Lưu Thanh",
+        "width": 1440,
+        "height": 960,
+        "credit": "BTC"
+      }
+    ],
+    "row": 19
+  },
+  {
+    "slug": "goc-nhin-tu-nguoi-trong-cuoc",
+    "title": "Góc nhìn từ người trong cuộc: Làm sao để sáng tạo mà không làm mất “hồn” Then?",
+    "category": "cung-then-luu-thanh",
+    "section": "talkshow-va-trai-nghiem",
+    "summary": "Ba khách mời chia sẻ cách sáng tạo, tiếp nối và lan tỏa Then trên cơ sở hiểu đúng di sản.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "pham-ngoc-trung",
+        "title": "PGS, TS Phạm Ngọc Trung: “Sáng tạo phải bắt nguồn từ sự am hiểu Then cổ”",
+        "level": 2
+      },
+      {
+        "id": "hoang-van-tam",
+        "title": "Nghệ nhân Hoàng Văn Tâm: Tận dụng nền tảng số nhưng đừng tách rời người giữ nghề",
+        "level": 2
+      },
+      {
+        "id": "lang-thuy-linh",
+        "title": "Chị Lăng Thùy Linh: Lan tỏa đi kèm trách nhiệm về độ chính xác",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "talkshow-pham-ngoc-trung",
+        "alt": "PGS, TS Phạm Ngọc Trung cùng các khách mời trong talkshow",
+        "width": 1440,
+        "height": 960,
+        "credit": "BTC Then Mạch Lưu Thanh"
+      },
+      {
+        "file": "talkshow-hoang-van-tam",
+        "alt": "Nghệ nhân Hoàng Văn Tâm giao lưu, trình diễn đàn Tính tại talkshow",
+        "width": 1440,
+        "height": 960,
+        "credit": "BTC Then Mạch Lưu Thanh"
+      },
+      {
+        "file": "talkshow-lang-thuy-linh",
+        "alt": "Chị Lăng Thùy Linh tại sự kiện Then Mạch Lưu Thanh",
+        "width": 960,
+        "height": 1440,
+        "credit": "BTC Thanh Mạch Lưu Thanh"
+      }
+    ],
+    "row": 20
+  },
+  {
+    "slug": "then-len-song-tich-tich-tinh-tang",
+    "title": "Then lên sóng truyền hình với tác phẩm “Tích Tịch Tình Tang”",
+    "category": "cung-then-luu-thanh",
+    "section": "lan-toa",
+    "summary": "Tiết mục “Tích Tịch Tình Tang” đưa tiếng đàn Tính, làn điệu Then và sắc màu văn hóa vùng cao lên sân khấu đại chúng.",
+    "cover": 1,
+    "headings": [
+      {
+        "id": "cuoc-gap-go",
+        "title": "Cuộc gặp gỡ giữa truyện cổ, hát Then và âm nhạc đương đại",
+        "level": 2
+      },
+      {
+        "id": "tren-san-khau",
+        "title": "Hình ảnh hóa di sản trên sân khấu giải trí",
+        "level": 2
+      },
+      {
+        "id": "suc-lan-toa",
+        "title": "Sức lan tỏa và câu hỏi đặt ra cho việc “trẻ hóa” di sản",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "tich-tich-tinh-tang-poster",
+        "alt": "Poster tiết mục Tích Tịch Tình Tang",
+        "width": 479,
+        "height": 640,
+        "credit": "Yeah1"
+      },
+      {
+        "file": "tich-tich-tinh-tang-san-khau",
+        "alt": "Các nghệ sĩ trình diễn Tích Tịch Tình Tang với đàn Tính",
+        "width": 1440,
+        "height": 960,
+        "credit": "BTC/YeaH1"
+      }
+    ],
+    "row": 21
+  },
+  {
+    "slug": "ban-do-bao-ton-hat-then-dan-tinh",
+    "title": "Từ câu lạc bộ xóm bản đến dự án sinh viên: Bản đồ bảo tồn Hát Then - Đàn Tính",
+    "category": "cung-then-luu-thanh",
+    "section": "lan-toa",
+    "summary": "Các mô hình bảo tồn Then từ câu lạc bộ địa phương, trường học, du lịch văn hóa đến dự án của người trẻ.",
+    "cover": 1,
+    "headings": [
+      {
+        "id": "clb-co-so",
+        "title": "Sức bền từ những câu lạc bộ cơ sở",
+        "level": 2
+      },
+      {
+        "id": "hoc-duong-va-san-khau",
+        "title": "Đưa Then vào học đường, sân khấu và dòng chảy sáng tác mới",
+        "level": 2
+      },
+      {
+        "id": "du-lich",
+        "title": "Gắn di sản với du lịch và lưu giữ hiện vật",
+        "level": 2
+      },
+      {
+        "id": "du-an-sinh-vien",
+        "title": "Làn gió mới từ các dự án của giới trẻ",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "bao-ton-nghe-nhan",
+        "alt": "Người thực hành Then trong trang phục truyền thống, cầm đàn Tính",
+        "width": 750,
+        "height": 482
+      },
+      {
+        "file": "bao-ton-trao-truyen",
+        "alt": "Nghệ nhân trao truyền đàn Tính cho thế hệ trẻ",
+        "width": 960,
+        "height": 659
+      }
+    ],
+    "row": 22
+  },
+  {
+    "slug": "nguoi-tre-tiep-noi-nhip-dan-tinh",
+    "title": "Từ giảng đường đến bản làng: Khi người trẻ tiếp nối nhịp đàn Tính",
+    "category": "cung-then-luu-thanh",
+    "section": "lan-toa",
+    "summary": "Từ hoạt động truyền thông và trải nghiệm ở đô thị đến việc học hát, học đàn ở bản làng, người trẻ đang góp sức giữ gìn Then.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "trai-nghiem-do-thi",
+        "title": "Tạo không gian trải nghiệm mới ngay giữa đô thị",
+        "level": 2
+      },
+      {
+        "id": "ban-lang-truong-hoc",
+        "title": "Bám rễ từ câu lạc bộ bản làng và trường học",
+        "level": 2
+      },
+      {
+        "id": "the-he-thay-then-tre",
+        "title": "Thế hệ thầy Then trẻ và sức bật từ dòng Then mới",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "nguoi-tre-tim-ve-then",
+        "alt": "Nhóm người trẻ gặp gỡ người thực hành Then",
+        "width": 1440,
+        "height": 960,
+        "credit": "BTC Then Mạch Lưu Thanh"
+      },
+      {
+        "file": "nhom-hat-then-tre",
+        "alt": "Nhóm hát Then biểu diễn với đàn Tính",
+        "width": 1175,
+        "height": 783,
+        "credit": "Vietnamnet"
+      }
+    ],
+    "row": 23
+  }
+]

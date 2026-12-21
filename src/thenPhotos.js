@@ -1,6 +1,6 @@
 const assets = import.meta.glob('./assets/then-photos/*.webp', { eager: true, query: '?url', import: 'default' })
 
-function photo(file, alt, source, credit) {
+export function photo(file, alt, source, credit) {
   return { src: assets[`./assets/then-photos/${file}.webp`], alt, source, credit }
 }
 

@@ -68,6 +68,9 @@ export default function HomePage() {
         <ul className="partner-strip" aria-label="Logo các đơn vị bảo trợ">
           {Array.from({ length: 7 }, (_, index) => <li key={index}><MediaSlot label="Logo đơn vị" shape="logo" /></li>)}
         </ul>
+        <div className="article-link-row">
+          <RouteButton to="/cung-then-luu-thanh#bao-chi" secondary>Báo chí viết về dự án <span aria-hidden="true">→</span></RouteButton>
+        </div>
       </Section>
 
       <Section id="kham-pha" title="Khám phá Then" tone="warm">

@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
+import ArticleLink from './ArticleLink.jsx'
 
-export default function PhotoGallery({ photos, label, className = '', captions = false, previewCount = photos.length }) {
+export default function PhotoGallery({ photos, label, className = '', captions = false, previewCount = photos.length, articleSlug, articleAnchor }) {
   const dialog = useRef(null)
   const [selectedIndex, setSelectedIndex] = useState(null)
   const selected = selectedIndex === null ? null : photos[selectedIndex]
@@ -18,19 +19,37 @@ export default function PhotoGallery({ photos, label, className = '', captions =
   return (
     <>
       <ul className={`photo-gallery ${className}`} aria-label={label}>
-        {previews.map((photo, index) => (
-          <li key={`${photo.src}-${photo.alt}`}>
-            <figure>
-              <button className="photo-thumbnail" type="button" aria-haspopup="dialog" aria-label={`Mở ảnh lớn: ${photo.alt}`} onClick={() => openPhoto(index)}>
-                <img src={photo.src} alt="" loading="lazy" />
-                <span aria-hidden="true">↗</span>
-              </button>
-              {captions && <figcaption>{photo.caption ?? photo.alt}</figcaption>}
-            </figure>
-          </li>
-        ))}
+        {previews.map((photo, index) => {
+          const image = (
+            <img
+              src={photo.src}
+              alt=""
+              width={photo.width}
+              height={photo.height}
+              loading="lazy"
+              style={photo.width && photo.height ? { '--photo-ratio': `${photo.width} / ${photo.height}` } : undefined}
+            />
+          )
+
+          return (
+            <li key={`${photo.src}-${photo.alt}`}>
+              <figure>
+                {articleSlug ? (
+                  <ArticleLink slug={articleSlug} anchor={articleAnchor} className="photo-thumbnail photo-thumbnail--article" ariaLabel={`Đọc bài từ ảnh: ${photo.alt}`}>
+                    {image}<span aria-hidden="true">→</span>
+                  </ArticleLink>
+                ) : (
+                  <button className="photo-thumbnail" type="button" aria-haspopup="dialog" aria-label={`Mở ảnh lớn: ${photo.alt}`} onClick={() => openPhoto(index)}>
+                    {image}<span aria-hidden="true">↗</span>
+                  </button>
+                )}
+                {captions && <figcaption>{photo.caption ?? photo.alt}</figcaption>}
+              </figure>
+            </li>
+          )
+        })}
       </ul>
-      <dialog className="photo-dialog" ref={dialog} aria-label={selected?.alt ?? label} onClose={() => setSelectedIndex(null)}>
+      {!articleSlug && <dialog className="photo-dialog" ref={dialog} aria-label={selected?.alt ?? label} onClose={() => setSelectedIndex(null)}>
         <div className="photo-dialog-actions">
           <button className="button button--secondary" type="button" onClick={() => dialog.current.close()}>Đóng ảnh</button>
           {selected && photos.length > 1 && (
@@ -43,14 +62,16 @@ export default function PhotoGallery({ photos, label, className = '', captions =
         </div>
         {selected && (
           <figure>
-            <img src={selected.src} alt={selected.alt} />
+            <img src={selected.src} alt={selected.alt} width={selected.width} height={selected.height} />
             <figcaption>
               {selected.alt}
-              {selected.source && <a href={selected.source} target="_blank" rel="noreferrer">{selected.credit ? `Ảnh: ${selected.credit}` : 'Nguồn ảnh'}</a>}
+              {selected.source ? (
+                <a href={selected.source} target="_blank" rel="noreferrer">{selected.credit ? `Ảnh: ${selected.credit}` : 'Nguồn ảnh'}</a>
+              ) : selected.credit && <span>Ảnh: {selected.credit}</span>}
             </figcaption>
           </figure>
         )}
-      </dialog>
+      </dialog>}
     </>
   )
 }

@@ -1,0 +1,347 @@
+[
+  {
+    "id": "gioi-thieu",
+    "title": "Giới thiệu dự án",
+    "articles": [
+      {
+        "outlet": "Truyền thông trẻ",
+        "title": "Then Mạch Lưu Thanh: Người trẻ và hành trình tiếp nối mạch nguồn di sản Then",
+        "url": "https://truyenthongtre.vn/then-mach-luu-thanh-nguoi-tre-va-hanh-trinh-tiep-noi-mach-nguon-di-san-then-2872.html",
+        "thumbnail": {
+          "file": "press-thumbnails/truyen-thong-tre-gioi-thieu.webp",
+          "width": 1000,
+          "height": 525,
+          "source": "https://ttt.1cdn.vn/thumbs/1200x630/2026/12/09/3.jpg"
+        }
+      },
+      {
+        "outlet": "Giải Trí Văn Hóa",
+        "title": "Then Mạch Lưu Thanh: Hành trình đưa Di sản Thực hành Then đến gần hơn với công chúng trẻ",
+        "url": "https://www.giaitrivanhoa.vn/2026/12/then-mach-luu-thanh-hanh-trinh-ua-di.html",
+        "thumbnail": {
+          "file": "press-thumbnails/giai-tri-van-hoa-gioi-thieu.webp",
+          "width": 1000,
+          "height": 615,
+          "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8AkOL7WahvtHLzbe_RfszvzzDWxV-XLIoF6p3_DWGMmyDmDsWacB1XpcfWzIobkKfnSA8-vBYnOiigrx_0Hlz93vJyZVl2jZHGQaO46FfzPvXNnuarycXVBsFQor8jh5YYMz2ZKgtVs4vgTAsmDo-2pGOCGhZVpa1eiD7SZXmiyw54pJd8dM6K71QA-U/w1200-h630-p-k-no-nu/1000015010.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "id": "24-11",
+    "title": "Hưởng ứng 24/11",
+    "articles": [
+      {
+        "outlet": "Báo Đại biểu Nhân dân",
+        "title": "Tiếng Then nguồn cội giữa dòng chảy đương đại",
+        "url": "https://daibieunhandan.vn/tieng-then-nguon-coi-giua-dong-chay-duong-dai-10443313.html",
+        "thumbnail": {
+          "file": "press-thumbnails/dai-bieu-nhan-dan-tieng-then.webp",
+          "width": 1000,
+          "height": 525,
+          "source": "https://dbnd.1cdn.vn/thumbs/1200x630/2026/11/13/img_2911.jpg"
+        }
+      },
+      {
+        "outlet": "Tạp chí Phổ biến và Tham vấn Pháp luật Việt Nam",
+        "title": "Không gian văn hoá đường Hùng Vương: Hành trình kết nối bản sắc xứ Lạng qua trải nghiệm thực tế",
+        "url": "https://phobienphapluat.vn/khong-gian-van-hoa-duong-hung-vuong-hanh-trinh-ket-noi-ban-sac-xu-lang-qua-trai-nghiem-thuc-te-a6898.html",
+        "thumbnail": {
+          "file": "press-thumbnails/pho-bien-phap-luat-lang-son.webp",
+          "width": 600,
+          "height": 400,
+          "source": "https://media.phobienphapluat.vn/thumb_x600x/images/2026/11/25/75-1795569272-2dow.jpg",
+          "position": "center 35%"
+        }
+      },
+      {
+        "outlet": "Tạp chí Sức khỏe Trẻ em",
+        "title": "Hơn 1000 người đồng diễn múa chầu tại Lạng Sơn: Lan toả bản sắc và gắn kết cộng đồng",
+        "url": "https://suckhoetreem.vn/xa-hoi/hon-1000-nguoi-dong-dien-mua-chau-tai-lang-son-lan-toa-ban-sac-va-gan-ket-cong-dong-132390.html",
+        "thumbnail": {
+          "file": "press-thumbnails/suc-khoe-tre-em-dong-dien.webp",
+          "width": 1000,
+          "height": 558,
+          "source": "https://file.suckhoetreem.vn/data/0/images/2026/11/26/upload_8/anh-1.png"
+        }
+      }
+    ]
+  },
+  {
+    "id": "truoc-su-kien",
+    "title": "Trước sự kiện",
+    "articles": [
+      {
+        "outlet": "54dantoc.vn",
+        "title": "Then Mạch Lưu Thanh: Theo dấu người trẻ từ hành trình lan tỏa di sản đến điểm hẹn văn hóa",
+        "url": "https://54dantoc.vn/di-san-phi-vat-the/then-mach-luu-thanh-theo-dau-nguoi-tre-tu-hanh-trinh-lan-toa-di-san-den-diem-hen-van-hoa.html",
+        "thumbnail": {
+          "file": "press-thumbnails/54-dan-toc-truoc-su-kien.webp",
+          "width": 1000,
+          "height": 667,
+          "source": "https://54dantoc.vn/uploads/public/2026/12/e31b40e6-fefc-4862-95da-1db79f387ee2-1600.webp"
+        }
+      },
+      {
+        "outlet": "Tinh hoa văn hóa",
+        "title": "Bài đăng giới thiệu sự kiện Then Mạch Lưu Thanh",
+        "url": "https://www.facebook.com/share/p/1FLesDotM1/",
+        "kind": "facebook",
+        "thumbnail": {
+          "file": "then-photos/nguoi-tre-tim-ve-then.webp",
+          "width": 1440,
+          "height": 960,
+          "illustrative": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "su-kien",
+    "title": "Sự kiện chính",
+    "articles": [
+      {
+        "outlet": "Giải Trí Văn Hóa",
+        "title": "Then Mạch Lưu Thanh: Điểm hẹn trải nghiệm và khám phá Di sản Thực hành Then",
+        "url": "https://www.giaitrivanhoa.vn/2026/12/then-mach-luu-thanh-iem-hen-trai-nghiem.html",
+        "thumbnail": {
+          "file": "press-thumbnails/giai-tri-van-hoa-su-kien.webp",
+          "width": 1000,
+          "height": 563,
+          "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOimNOnnpnFSx7Hij4a0pxOynD3ssIrmcXxJu8cQVKJO8umvC82ClbBt5N7fDv7DyGTfCpnuZEkWUPl5dut3My-y75tGM5qBEAJNpxYsp49b2ZHCpKsSD1NI3R5eqcT5_tIB7xP3VP5qzJ8L3lFOQ8MW7_ZSdVIyVtp4EA4sDQU6pYNnqs9VJsbBZaCRw/w1200-h630-p-k-no-nu/1000016324.jpg"
+        }
+      },
+      {
+        "outlet": "Báo Đại biểu Nhân dân",
+        "title": "Then Mạch Lưu Thanh: Khi người trẻ nỗ lực lan toả nét đẹp di sản truyền thống",
+        "url": "https://daibieunhandan.vn/then-mach-luu-thanh-khi-nguoi-tre-no-luc-lan-toa-net-dep-di-san-truyen-thong-10447822.html",
+        "thumbnail": {
+          "file": "press-thumbnails/dai-bieu-nhan-dan-then-mach-luu-thanh.webp",
+          "width": 1000,
+          "height": 525,
+          "source": "https://dbnd.1cdn.vn/thumbs/1200x630/2026/12/15/anh-9.png"
+        }
+      },
+      {
+        "outlet": "Pháp luật Chính sách",
+        "title": "Hát Then về giữa Hà Nội và câu hỏi người trẻ sẽ giữ di sản này thế nào",
+        "url": "https://phapluatchinhsach.vn/hat-then-ve-giua-ha-noi-va-cau-hoi-nguoi-tre-se-giu-di-san-nay-the-nao-973129126622851625.html",
+        "thumbnail": {
+          "file": "press-thumbnails/phap-luat-chinh-sach-ha-noi.webp",
+          "width": 1000,
+          "height": 525,
+          "source": "https://cdn.phapluatchinhsach.vn/media/01M9YBNJV7SA4KQ92VA8PW9RJK/s1/r3l/og-1200x630.jpg"
+        }
+      },
+      {
+        "outlet": "Tạp chí Sức khỏe Trẻ em",
+        "title": "Đắm mình trong không gian trải nghiệm di sản văn hóa hát Then - đàn Tính ngay giữa lòng Hà Nội",
+        "url": "https://suckhoetreem.vn/xa-hoi/dam-minh-trong-khong-gian-trai-nghiem-di-san-van-hoa-hat-then-dan-tinh-ngay-giua-long-ha-noi-132537.html",
+        "thumbnail": {
+          "file": "press-thumbnails/suc-khoe-tre-em-trai-nghiem.webp",
+          "width": 1000,
+          "height": 666,
+          "source": "https://file.suckhoetreem.vn/data/0/images/2026/12/17/upload_8/then-7.jpg"
+        }
+      },
+      {
+        "outlet": "Tạp chí Phổ biến và Tham vấn Pháp luật Việt Nam",
+        "title": "‘Then Mạch Lưu Thanh’: Nỗ lực của người trẻ trong việc lan tỏa giá trị di sản truyền thống",
+        "url": "https://phobienphapluat.vn/then-mach-luu-thanh-no-luc-cua-nguoi-tre-trong-viec-lan-toa-gia-tri-di-san-truyen-thong-a7074.html",
+        "thumbnail": {
+          "file": "press-thumbnails/pho-bien-phap-luat-su-kien.webp",
+          "width": 600,
+          "height": 400,
+          "source": "https://media.phobienphapluat.vn/thumb_x600x/images/2026/12/14/75-1797260407-13.jpg",
+          "position": "center 30%"
+        }
+      },
+      {
+        "outlet": "Tạp chí Đồ uống Việt Nam",
+        "title": "Kết nối người trẻ với văn hóa và trải nghiệm Di sản Thực hành Then",
+        "url": "https://douongvietnam.vn/ket-noi-nguoi-tre-voi-van-hoa-va-trai-nghiem-di-san-thuc-hanh-then.htm",
+        "thumbnail": {
+          "file": "press-thumbnails/do-uong-viet-nam.webp",
+          "width": 600,
+          "height": 400,
+          "source": "https://douongvietnam.vn/pic/News/img_9113_6947_HasThumb.JPG"
+        }
+      },
+      {
+        "outlet": "Gia Đình Mới",
+        "title": "Đánh thức mạch nguồn di sản qua không gian trải nghiệm văn hóa “Then Mạch Lưu Thanh”",
+        "url": "https://giadinhmoi.vn/then-mach-luu-thanh-danh-thuc-mach-nguon-di-san-hat-then-d101864.html",
+        "thumbnail": {
+          "file": "press-thumbnails/gia-dinh-moi-danh-thuc-mach-nguon.webp",
+          "width": 960,
+          "height": 540,
+          "source": "https://t.ex-cdn.com/giadinhmoi.vn/960w/files/content/2026/12/15/then-6-1611.jpg"
+        }
+      },
+      {
+        "outlet": "Sở hữu Trí tuệ và Sáng tạo",
+        "title": "Then Mạch Lưu Thanh: Tọa đàm về hát Then thu hút công chúng trẻ Thủ đô",
+        "url": "https://sohuutritue.net.vn/then-mach-luu-thanh-toa-dam-ve-hat-then-thu-hut-cong-chung-tre-thu-do-d442818.html",
+        "thumbnail": {
+          "file": "press-thumbnails/so-huu-tri-tue-talkshow.webp",
+          "width": 560,
+          "height": 315,
+          "source": "https://media.sohuutritue.net.vn/resize/560x315/files/news/2026/12/14/then-mach-luu-thanh-toa-dam-ve-hat-then-thu-hut-cong-chung-tre-thu-do-173228.jpg"
+        }
+      },
+      {
+        "outlet": "Tạp chí Du lịch Việt Nam",
+        "title": "Then Mạch Lưu Thanh: Tiếp nối Di sản Thực hành Then trong đời sống đương đại",
+        "url": "https://vntravel.org.vn/su-kien-van-hoa-then-mach-luu-thanh-no-luc-cua-nguoi-tre-trong-viec-lan-toa-gia-tri-di-san-truyen-thong-a10703.html",
+        "thumbnail": {
+          "file": "press-thumbnails/du-lich-viet-nam.webp",
+          "width": 1000,
+          "height": 525,
+          "source": "https://vntravel.org.vn/zoom-share/1200x630/uploads/blog/viethoang/2026/12/15/anh-1-thumbnail-1797303192.jpg"
+        }
+      },
+      {
+        "outlet": "TechZ",
+        "title": "Làn điệu hát Then - đàn Tính ngân vang giữa không gian văn hóa tại Thủ đô, khẳng định sức hút di sản ngàn đời",
+        "url": "https://www.techz.vn/187-1226-5-lan-dieu-hat-then-dan-tinh-ngan-vang-giua-khong-gian-van-hoa-tai-thu-do-khang-dinh-suc-hut-di-san-ngan-doi-ylt720976.html",
+        "thumbnail": {
+          "file": "press-thumbnails/techz.webp",
+          "width": 1000,
+          "height": 533,
+          "source": "https://media.techz.vn/media2019/upload2019/2026/12/15/2_15122026150754.jpg"
+        }
+      },
+      {
+        "outlet": "Orleva.vn",
+        "title": "Then Mạch Lưu Thanh: Sức sống di sản qua không gian biểu diễn nghệ thuật hát Then - đàn Tính",
+        "url": "https://orleva.vn/then-mach-luu-thanh-suc-song-di-san-qua-khong-gian-bieu-dien-nghe-thuat-hat-then-dan-tinh.html",
+        "thumbnail": {
+          "file": "press-thumbnails/orleva-bieu-dien.webp",
+          "width": 1000,
+          "height": 525,
+          "source": "https://orleva.vn/og/img/2026/12/r3/9ef3e8e5-7c14-4b0a-b116-74c1864723b7-md.avif.jpg"
+        }
+      },
+      {
+        "outlet": "Truyền thông trẻ",
+        "title": "Đưa thanh âm di sản Thực hành Then đến gần hơn với giới trẻ",
+        "url": "https://truyenthongtre.vn/dua-thanh-am-di-san-thuc-hanh-then-den-gan-hon-voi-gioi-tre-2888.html",
+        "thumbnail": {
+          "file": "press-thumbnails/truyen-thong-tre-su-kien.webp",
+          "width": 1000,
+          "height": 525,
+          "source": "https://ttt.1cdn.vn/thumbs/1200x630/2026/12/13/anh-3.2-1-.jpg"
+        }
+      },
+      {
+        "outlet": "Tạp chí Văn hóa Nghệ thuật",
+        "title": "Mang Then đến gần hơn với người trẻ Thủ đô",
+        "url": "https://vanhoanghethuat.vn/mang-then-den-gan-hon-voi-nguoi-tre-thu-do-77764055.html",
+        "thumbnail": {
+          "file": "press-thumbnails/van-hoa-nghe-thuat.webp",
+          "width": 1000,
+          "height": 523,
+          "source": "https://static-images.vanhoanghethuat.vn/vps_images_publish/00002/000015/2026/12/14/mang-then-den-gan-hon-voi-nguoi-tre-thu-do-30.jpg?width=0&s=4Vs_LzEnJ-k5Fwcz2XeWlw"
+        }
+      },
+      {
+        "outlet": "Gia Đình Mới",
+        "title": "Then Mạch Lưu Thanh đưa hát Then, đàn Tính đến gần người trẻ",
+        "url": "https://giadinhmoi.vn/then-mach-luu-thanh-dua-hat-then-dan-tinh-den-gan-nguoi-tre-d101727.html",
+        "thumbnail": {
+          "file": "then-photos/talkshow-then-mach-luu-thanh.webp",
+          "width": 1440,
+          "height": 960,
+          "illustrative": true
+        }
+      },
+      {
+        "outlet": "Báo Quân đội nhân dân",
+        "title": "Ngân vang điệu Then giữa lòng Thủ đô",
+        "url": "https://www.qdnd.vn/van-hoa/doi-song/ngan-vang-dieu-then-giua-long-thu-do-1069305",
+        "thumbnail": {
+          "file": "press-thumbnails/quan-doi-nhan-dan.webp",
+          "width": 833,
+          "height": 800,
+          "source": "https://file3.qdnd.vn/data/images/0/2026/12/16/upload_2126/1 3.jpg?w=1200",
+          "position": "center top"
+        }
+      },
+      {
+        "outlet": "Vietnam.vn",
+        "title": "Then Mạch Lưu Thanh: Khi người trẻ nỗ lực lan toả nét đẹp di sản truyền thống",
+        "url": "https://www.vietnam.vn/then-mach-luu-thanh-khi-nguoi-tre-no-luc-lan-toa-net-dep-di-san-truyen-thong",
+        "thumbnail": {
+          "file": "press-thumbnails/dai-bieu-nhan-dan-then-mach-luu-thanh.webp",
+          "width": 1000,
+          "height": 525,
+          "source": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/15/1797319964611_anh-9.png"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hau-su-kien",
+    "title": "Hậu sự kiện",
+    "articles": [
+      {
+        "outlet": "The Best in Vietnam",
+        "title": "Sức sống mới của di sản Thực hành Then khi được đưa đến với khán giả Thủ đô",
+        "url": "https://thebestvietnam.vn/suc-song-moi-cua-di-san-thuc-hanh-then-khi-duoc-dua-den-voi-khan-gia-thu-do",
+        "thumbnail": {
+          "file": "press-thumbnails/the-best-in-vietnam.webp",
+          "width": 1000,
+          "height": 667,
+          "source": "https://thebestvietnam.vn/wp-content/uploads/2026/12/image-f2e6bcc1.jpeg"
+        }
+      },
+      {
+        "outlet": "Đặc san Báo chí Trẻ",
+        "title": "Bài đăng tổng kết dự án Then Mạch Lưu Thanh",
+        "url": "https://www.facebook.com/share/p/1K5FoGQLr3/",
+        "kind": "facebook",
+        "thumbnail": {
+          "file": "then-photos/talkshow-khan-gia.webp",
+          "width": 1440,
+          "height": 960,
+          "illustrative": true
+        }
+      },
+      {
+        "outlet": "Sinhvienplus.edu.vn",
+        "title": "Then Mạch Lưu Thanh: Nhìn lại hành trình người trẻ viết tiếp câu chuyện di sản Thực hành Then",
+        "url": "https://sinhvienplus.edu.vn/tin-tuc/then-mach-luu-thanh-nhin-lai-hanh-trinh-nguoi-tre-viet-tiep-cau-chuyen-di-san-th.html",
+        "thumbnail": {
+          "file": "press-thumbnails/sinhvienplus.webp",
+          "width": 1000,
+          "height": 667,
+          "source": "https://sinhvienplus.edu.vn/media/5a07a415-5f19-4fa5-a815-ef7c498337d0",
+          "position": "center 65%"
+        }
+      },
+      {
+        "outlet": "Diễn đàn Tiếng nói Khởi nghiệp Quốc gia",
+        "title": "“Then Mạch Lưu Thanh”: Đổi mới phương thức tiếp cận di sản để kiến tạo giá trị văn hóa đương đại.",
+        "url": "https://vinen.vn/tin-tuc-quotthen-mach-luu-thanhquot-doi-moi-phuong-thuc-tiep-can-di-san-de-kien-tao-gia-tri-van-hoa-duong-dai-2008.html",
+        "thumbnail": {
+          "file": "press-thumbnails/vinen.webp",
+          "width": 1000,
+          "height": 667,
+          "source": "https://vinen.vn/cdn/uploadv2/news/1797262988_32798f28-de92-4b4b-bd08-f1d6b70e4542.jpeg",
+          "position": "center 65%"
+        }
+      },
+      {
+        "outlet": "Việt Báo",
+        "title": "Then Mạch Lưu Thanh: Dấu ấn trên hành trình người trẻ lan tỏa Di sản Thực hành Then",
+        "url": "https://vietbao.vn/then-mach-luu-thanh-dau-an-tren-hanh-trinh-nguoi-tre-lan-toa-di-san-thuc-hanh-then-619014.html",
+        "thumbnail": {
+          "file": "press-thumbnails/viet-bao.webp",
+          "width": 1000,
+          "height": 525,
+          "source": "https://vietbao.vn/zoom-share/1200x630/uploads/images/2026/12/14/2-1797237028.jpg"
+        }
+      }
+    ]
+  }
+]

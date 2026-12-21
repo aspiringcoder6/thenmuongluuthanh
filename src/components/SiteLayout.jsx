@@ -1,7 +1,10 @@
-import { useLayoutEffect, useState } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import { Link, Outlet, useLocation } from 'react-router-dom'
+import AmbientBackdrop from './AmbientBackdrop.jsx'
 import { siteLinks, siteName, topicLinks } from '../site.js'
 import { artwork } from '../artwork.js'
+import { getArticleFromPath } from '../content/articles.js'
+import { useScrollReveal } from '../hooks/useScrollReveal.js'
 
 function Brand({ onClick }) {
   return (
@@ -16,7 +19,8 @@ function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false)
   const currentPath = pathname.replace(/\/+$/, '') || '/'
   const sectionLink = siteLinks.find(({ to }) => to === `${currentPath}${hash}`)
-  const activeLink = sectionLink?.to ?? currentPath
+  const article = getArticleFromPath(currentPath)
+  const activeLink = article ? `/${article.category}` : sectionLink?.to ?? currentPath
 
   return (
     <header className="site-header">
@@ -63,6 +67,7 @@ function SiteFooter() {
 
   return (
     <footer className="site-footer">
+      <AmbientBackdrop subtle />
       <div className="container">
         <div className="footer-grid">
           <div>
@@ -100,11 +105,13 @@ function SiteFooter() {
 
 export function SiteLayout() {
   const { pathname, hash, key } = useLocation()
+  const mainRef = useRef(null)
 
   useLayoutEffect(() => {
     const currentPath = pathname.replace(/\/+$/, '') || '/'
     const topic = topicLinks.find(({ to }) => to === currentPath)
-    const pageTitle = topic?.label ?? 'Không tìm thấy trang'
+    const article = getArticleFromPath(currentPath)
+    const pageTitle = article?.title ?? topic?.label ?? 'Không tìm thấy trang'
     document.title = currentPath === '/' ? siteName : `${pageTitle} | ${siteName}`
 
     const target = hash ? document.getElementById(hash.slice(1)) : null
@@ -116,10 +123,12 @@ export function SiteLayout() {
     }
   }, [pathname, hash, key])
 
+  useScrollReveal(mainRef, pathname)
+
   return (
     <>
       <SiteHeader key={pathname} />
-      <main id="noi-dung" tabIndex={-1}>
+      <main ref={mainRef} id="noi-dung" tabIndex={-1}>
         <Outlet />
       </main>
       <SiteFooter />

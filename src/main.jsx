@@ -7,6 +7,7 @@ import HieuThenPage from './pages/HieuThenPage.jsx'
 import NgheThenPage from './pages/NgheThenPage.jsx'
 import GapThenPage from './pages/GapThenPage.jsx'
 import CungThenPage from './pages/CungThenPage.jsx'
+import ArticlePage from './pages/ArticlePage.jsx'
 import { PageHeading, RouteButton } from './components/Wireframe.jsx'
 import './styles.css'
 
@@ -31,6 +32,7 @@ createRoot(document.getElementById('root')).render(
           <Route path="nghe-then" element={<NgheThenPage />} />
           <Route path="gap-then" element={<GapThenPage />} />
           <Route path="cung-then-luu-thanh" element={<CungThenPage />} />
+          <Route path="bai-viet/:slug" element={<ArticlePage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
