@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom'
 import AmbientBackdrop from '../components/AmbientBackdrop.jsx'
 import Carousel from '../components/Carousel.jsx'
+import ProjectPartners from '../components/ProjectPartners.jsx'
 import { MediaSlot, RouteButton, Section, SoundToggle } from '../components/Wireframe.jsx'
 import { artwork } from '../artwork.js'
+import { audio } from '../media.js'
 import { siteName, topicLinks } from '../site.js'
 
 const topicIllustrations = {
@@ -38,9 +40,9 @@ export default function HomePage() {
             </div>
           </div>
           <div className="home-instrument">
-            <SoundToggle label="Nhạc nền Then / đàn tính" />
+            <SoundToggle label="Nhạc nền Then / đàn tính" src={audio.theme} loop />
             <img src={artwork.lute} alt="Minh họa cây đàn tính" width="1045" height="1657" />
-            <SoundToggle label="Nghe tiếng đàn tính" />
+            <SoundToggle label="Nghe tiếng đàn tính" src={audio.instrumental} />
           </div>
         </div>
       </section>
@@ -54,20 +56,15 @@ export default function HomePage() {
         <div className="project-topics">
           <article className="card card--padded project-topic">
             <h3>Ý nghĩa tên gọi</h3>
-            <p>Then Mạch Lưu Thanh là tên dự án giới thiệu Then qua âm nhạc, nghi lễ và câu chuyện của người thực hành.</p>
+            <p>Tên gọi “Then Mạch Lưu Thanh” được hình thành từ ba lớp ý nghĩa. “Then” là di sản văn hóa hát Then – đàn tính. “Mạch” gợi dòng chảy, mạch nguồn văn hóa được tiếp nối qua nhiều thế hệ. “Lưu thanh” là những thanh âm được lưu giữ, cất lên và lan truyền theo thời gian. Tên gọi vì thế hình dung hát Then – đàn tính như một mạch nguồn văn hóa không ngừng chảy, nơi mỗi thế hệ vừa tiếp nhận những giá trị được trao truyền, vừa góp phần đưa di sản ấy đi tiếp.</p>
+            <p>“Then Mạch Lưu Thanh” còn nhấn mạnh sức sống của di sản qua âm thanh, từ tiếng hát Then, tiếng đàn tính đến những câu chuyện, ký ức và trải nghiệm được kể lại. Dự án mong muốn trở thành một điểm nối để những thanh âm của Then được vang lên, được lắng nghe và tiếp tục lưu truyền trong đời sống hôm nay.</p>
           </article>
           <article className="card card--padded project-topic">
             <h3>Sứ mệnh và đối tượng</h3>
-            <p>Dự án mở một lối tìm hiểu Then cho người trẻ và những ai quan tâm đến di sản của người Tày, Nùng và Thái.</p>
-          </article>
-          <article className="card card--padded project-topic">
-            <h3>Đội ngũ và đơn vị bảo trợ</h3>
-            <p className="muted">Thông tin sẽ được cập nhật.</p>
+            <p>Đây là dự án truyền thông do nhóm sinh viên thực hiện nhằm quảng bá vẻ đẹp của hát Then – đàn tính của ba dân tộc Tày, Nùng và Thái đến công chúng, đặc biệt trên các nền tảng mạng xã hội. Thông qua nội dung truyền thông kết hợp với các hoạt động trải nghiệm, dự án hướng tới nâng cao nhận thức của giới trẻ về giá trị di sản văn hóa phi vật thể quốc gia, đồng thời khơi gợi lòng tự hào và tình yêu nghệ thuật truyền thống trong cộng đồng.</p>
           </article>
         </div>
-        <ul className="partner-strip" aria-label="Logo các đơn vị bảo trợ">
-          {Array.from({ length: 7 }, (_, index) => <li key={index}><MediaSlot label="Logo đơn vị" shape="logo" /></li>)}
-        </ul>
+        <ProjectPartners />
         <div className="article-link-row">
           <RouteButton to="/cung-then-luu-thanh#bao-chi" secondary>Báo chí viết về dự án <span aria-hidden="true">→</span></RouteButton>
         </div>

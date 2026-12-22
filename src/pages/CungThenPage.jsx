@@ -1,8 +1,9 @@
 import ArticleLink, { ArticleTitleLink } from '../components/ArticleLink.jsx'
 import PhotoGallery from '../components/PhotoGallery.jsx'
 import PressCoverage from '../components/PressCoverage.jsx'
-import { JourneyLinks, MediaCard, PageHeading, Section } from '../components/Wireframe.jsx'
+import { JourneyLinks, MediaCard, PageHeading, Section, VideoPlayer } from '../components/Wireframe.jsx'
 import { artwork } from '../artwork.js'
+import { video } from '../media.js'
 import { getArticle } from '../content/articles.js'
 
 const sections = [
@@ -42,8 +43,8 @@ export default function CungThenPage() {
             <h3><ArticleTitleLink slug={recap.slug} /></h3>
             <p className="muted">{recap.summary}</p>
             <ArticleLink slug={recap.slug} className="button">Đọc recap talkshow →</ArticleLink>
-            <p className="media-note muted">Bản ghi talkshow sẽ được cập nhật.</p>
           </div>
+          <VideoPlayer {...video.recap} />
         </article>
         <div className="cluster">
           <h3>Khách mời và những chia sẻ</h3>
@@ -68,9 +69,9 @@ export default function CungThenPage() {
             <h3><ArticleTitleLink slug={performance.slug} /></h3>
             <p className="muted">{performance.summary}</p>
             <ArticleLink slug={performance.slug} className="button">Đọc bài viết →</ArticleLink>
-            <p className="media-note muted">Video tiết mục sẽ được cập nhật.</p>
           </div>
         </article>
+        <div className="cluster"><VideoPlayer {...video.television} /></div>
         <div className="cluster">
           <h3>Những dự án, mô hình Then đã có</h3>
           <div className="tile-grid tile-grid--three project-articles">

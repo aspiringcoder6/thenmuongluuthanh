@@ -34,11 +34,11 @@ export const hieuPhotos = {
     photo("then-cau-mua", "Thẻ ảnh nghi lễ Then cầu mùa", "https://www.facebook.com/share/p/1CyiYPwDM2/"),
     photo("then-chua-benh", "Thẻ ảnh nghi lễ Then chữa bệnh", "https://www.facebook.com/share/p/1CyiYPwDM2/"),
     photo("then-cap-sac", "Thẻ ảnh Then cấp sắc và thăng sắc", "https://www.facebook.com/share/p/1CyiYPwDM2/"),
+    photo("then-cau-tu", "Thẻ ảnh nghi lễ Then cầu tự", "https://www.facebook.com/share/p/1CyiYPwDM2/"),
   ],
   ritualSeries: [
     photo("giai-ma-then-nghi-le-bia-trai", "Nửa trái bìa bộ ảnh Giải mã nghi lễ Then", "https://www.facebook.com/share/p/1CyiYPwDM2/"),
     photo("giai-ma-then-nghi-le-bia-phai", "Nửa phải bìa bộ ảnh Giải mã nghi lễ Then", "https://www.facebook.com/share/p/1CyiYPwDM2/"),
-    photo("then-cau-tu", "Thẻ ảnh nghi lễ Then cầu tự", "https://www.facebook.com/share/p/1CyiYPwDM2/"),
   ],
   figures: [
     photo("nhan-vat-ngoc-hoang", "Thẻ nhân vật Ngọc Hoàng, người cai quản Mường Trời", "https://scontent.fhan5-8.fna.fbcdn.net/v/t39.30808-6/920912951_122124295329497297_2579384231383554109_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s2048x1365&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=wI3fpJQBttkQ7kNvwFEalrX&_nc_oc=AdpDrelUUfjz0kD9IRz6qDri_z-UanJzF7HCU5LVMCMF_cBf3A-Euy1XqrW5Z5I_EIFvMzxwWdqcXAcI6fqcUTUR&_nc_zt=23&_nc_ht=scontent.fhan5-8.fna&_nc_gid=q9VxiQ0QwcdAl-hQyxDWVw&_nc_ss=7b3a8&oh=00_AQWjJUwo9HZZ_OuEuNkdWPrvO82RzAHMMQm5q8kRFFYVOg&oe=6B2D6EF2"),

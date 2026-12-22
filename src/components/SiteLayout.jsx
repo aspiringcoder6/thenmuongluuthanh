@@ -125,10 +125,17 @@ export function SiteLayout() {
 
   useScrollReveal(mainRef, pathname)
 
+  function pauseOtherMedia({ target }) {
+    if (!(target instanceof HTMLMediaElement)) return
+    for (const player of mainRef.current.querySelectorAll('audio, video')) {
+      if (player !== target && !player.paused) player.pause()
+    }
+  }
+
   return (
     <>
       <SiteHeader key={pathname} />
-      <main ref={mainRef} id="noi-dung" tabIndex={-1}>
+      <main ref={mainRef} id="noi-dung" tabIndex={-1} onPlayCapture={pauseOtherMedia}>
         <Outlet />
       </main>
       <SiteFooter />

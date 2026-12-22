@@ -6,7 +6,7 @@ const revealTargets = [
   '.home-instrument',
   '.page-heading-inner > :is(.display-title, .page-description, .audio-slot, .section-links)',
   '.section :is(.section-title, h3, h4, p)',
-  '.section :is(.card, .carousel, .topic-tile, .partner-strip, .contact-actions, .ritual-types, .audio-slot)',
+  '.section :is(.card, .carousel, .topic-tile, .contact-actions, .ritual-types, .audio-slot, .video-player)',
   '.section :is(.media-links, .article-link-row, .talkshow-feature-image, .press-filters)',
   '.section .timeline > li',
   '.journey-inner',

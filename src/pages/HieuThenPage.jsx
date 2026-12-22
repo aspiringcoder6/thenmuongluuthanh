@@ -1,10 +1,12 @@
 import { useState } from 'react'
 import ArticleLink, { ArticleTitleLink } from '../components/ArticleLink.jsx'
 import ArticleTeaser from '../components/ArticleTeaser.jsx'
+import AudioPlayer from '../components/AudioPlayer.jsx'
 import Carousel from '../components/Carousel.jsx'
 import PhotoGallery from '../components/PhotoGallery.jsx'
-import { AudioSlot, DetailButton, JourneyLinks, MediaCard, MediaSlot, PageHeading, Section } from '../components/Wireframe.jsx'
+import { DetailButton, JourneyLinks, MediaCard, PageHeading, Section, VideoPlayer } from '../components/Wireframe.jsx'
 import { artwork } from '../artwork.js'
+import { audio, video } from '../media.js'
 import { hieuPhotos } from '../thenPhotos.js'
 
 const introduction = [
@@ -18,7 +20,7 @@ const rituals = [
   { name: 'Cầu mùa', photo: hieuPhotos.rituals[1], anchor: 'cau-mua' },
   { name: 'Chữa bệnh', photo: hieuPhotos.rituals[2], anchor: 'chua-benh' },
   { name: 'Cấp sắc', photo: hieuPhotos.rituals[3], anchor: 'cap-sac' },
-  { name: 'Kỳ yên', photo: hieuPhotos.rituals[0], anchor: 'cau-an' },
+  { name: 'Cầu Tự', photo: hieuPhotos.rituals[4], anchor: 'cau-tu' },
 ]
 
 const worlds = [
@@ -66,9 +68,12 @@ function ThenTypes() {
       ) : (
         <div className="then-type-panel">
           <h3>Then văn nghệ / Then sân khấu</h3>
-          <MediaCard title={<ArticleTitleLink slug="then-nghi-le-va-then-van-nghe" anchor="then-van-nghe">Biểu diễn Then</ArticleTitleLink>} media={
-            <PhotoGallery photos={hieuPhotos.stage} label="Ảnh Then văn nghệ" className="photo-gallery--card" previewCount={1} articleSlug="then-nghi-le-va-then-van-nghe" articleAnchor="then-van-nghe" />
-          } />
+          <div className="tile-grid tile-grid--two video-grid">
+            <VideoPlayer {...video.stage} />
+            <MediaCard title={<ArticleTitleLink slug="then-nghi-le-va-then-van-nghe" anchor="then-van-nghe">Biểu diễn Then</ArticleTitleLink>} media={
+              <PhotoGallery photos={hieuPhotos.stage} label="Ảnh Then văn nghệ" className="photo-gallery--card" previewCount={1} articleSlug="then-nghi-le-va-then-van-nghe" articleAnchor="then-van-nghe" />
+            } />
+          </div>
         </div>
       )}
       <ArticleTeaser slug="then-nghi-le-va-then-van-nghe" />
@@ -136,8 +141,8 @@ function ThenJourney() {
 export default function HieuThenPage() {
   return (
     <>
-      <PageHeading title="Hiểu Then" titleLines={['Hiểu', 'Then']} description="Tìm hiểu cội nguồn, nghi lễ và thế giới nhân vật trong Then." illustration={artwork.bell} sound>
-        <AudioSlot label="Lời mở đầu của Thầy Then" />
+      <PageHeading title="Hiểu Then" titleLines={['Hiểu', 'Then']} description="Tìm hiểu cội nguồn, nghi lễ và thế giới nhân vật trong Then." illustration={artwork.bell} sound={audio.theme}>
+        <AudioPlayer label="Lời mở đầu của Thầy Then" src={audio.introduction} />
       </PageHeading>
 
       <Section id="then-la-gi" number="1" title="Then là gì? Nguồn gốc và di sản">
@@ -145,7 +150,7 @@ export default function HieuThenPage() {
           {introduction.map(({ title, photos, description, anchor }, index) => (
             <MediaCard key={title} title={<ArticleTitleLink slug="thuc-hanh-then" anchor={index === 0 ? undefined : anchor}>{title}</ArticleTitleLink>} description={description} media={
               <PhotoGallery photos={photos} label={`Ảnh ${title}`} className="photo-gallery--card photo-gallery--crop" previewCount={1} articleSlug="thuc-hanh-then" articleAnchor={index === 0 ? undefined : anchor} />
-            } action={index === 0 && <DetailButton title="Video giới thiệu về Then" label="Video giới thiệu" content={<MediaSlot label="Video giới thiệu về Then" kind="video" />} />} />
+            } />
           ))}
         </div>
         <ThenTypes />

@@ -1,4 +1,4 @@
-import { useRef } from 'react'
+import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { artwork } from '../artwork.js'
 import AmbientBackdrop from './AmbientBackdrop.jsx'
@@ -23,7 +23,7 @@ export function PageHeading({ title, titleLines, description, illustration, sect
             <span aria-hidden="true">›</span>
             <span aria-current="page">{title}</span>
           </nav>
-          {sound && <SoundToggle label="Đàn tính và hát Then" />}
+          {sound && <SoundToggle label="Đàn tính và hát Then" src={sound} />}
         </div>
         <div className="page-heading-inner">
           {illustration && <img className="page-illustration" src={illustration} alt="" />}
@@ -98,31 +98,36 @@ export function MediaCard({ title, label, kind, src, fit, description, action, m
   )
 }
 
-export function SoundToggle({ label }) {
-  return <button type="button" className="button button--secondary sound-toggle" disabled title="Bản thu sẽ được cập nhật"><span aria-hidden="true">♫</span> {label}</button>
-}
+export function SoundToggle({ label, src, loop = false }) {
+  const player = useRef(null)
+  const [playing, setPlaying] = useState(false)
+  const [failed, setFailed] = useState(false)
 
-const waveHeights = [9, 18, 12, 29, 22, 34, 17, 12, 24, 30, 12, 25, 36, 20, 11, 29, 17, 24, 34, 15, 9, 21, 26, 12]
+  function togglePlayback() {
+    const element = player.current
+    if (!element.paused) {
+      element.pause()
+      return
+    }
+    setFailed(false)
+    element.play().catch((error) => {
+      if (error.name !== 'AbortError') setFailed(true)
+    })
+  }
 
-export function AudioSlot({ label, src, description, full = false }) {
   return (
-    <div className="audio-slot">
-      <div className="audio-slot-label">
-        <span className="audio-icon" aria-hidden="true">♫</span>
-        <div>
-          <div>{label}</div>
-          {description && <small>{description}</small>}
-        </div>
-        {full && !src && <button type="button" className="button button--secondary audio-all" disabled>Phát toàn bộ</button>}
-      </div>
-      <div className="audio-wave" aria-hidden="true">
-        {[...waveHeights, ...waveHeights].map((height, index) => <i key={index} style={{ '--wave-height': `${height}px` }} />)}
-      </div>
-      {src ? <audio controls src={src} aria-label={label} /> : (
-        <div className="audio-controls"><button type="button" disabled aria-label={`Phát: ${label}`}>▶</button><span className="audio-track" aria-hidden="true" /><small>Bản thu sẽ được cập nhật</small></div>
-      )}
+    <div className="sound-control">
+      <button type="button" className="button button--secondary sound-toggle" aria-pressed={playing} onClick={togglePlayback}>
+        <span aria-hidden="true">{playing ? 'Ⅱ' : '♫'}</span> {label}
+      </button>
+      <audio ref={player} src={src} preload="none" loop={loop} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} />
+      {failed && <small role="status">Chưa phát được âm thanh.</small>}
     </div>
   )
+}
+
+export function VideoPlayer({ src, poster, label }) {
+  return <video className="video-player" controls playsInline preload="none" src={src} poster={poster} aria-label={label} />
 }
 
 export function JourneyLinks({ items, title = 'Tiếp tục hành trình' }) {

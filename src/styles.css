@@ -301,7 +301,7 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
   transform: rotate(18deg);
   filter: drop-shadow(0 12px 30px #08134475);
 }
-.home-instrument .sound-toggle:first-child { justify-self: end; }
+.home-instrument .sound-control:first-child { justify-self: end; }
 
 .hero-logo {
   width: clamp(240px, 29vw, 388px);
@@ -349,6 +349,8 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
 .button:disabled { border-color: var(--line); background: #ffffff0a; color: #c3c8e3; }
 .menu-toggle { display: none; }
 .sound-toggle { min-height: 38px; padding: 7px 11px; font-size: 0.82rem; }
+.sound-toggle[aria-pressed='true'] { color: var(--deep); background: var(--gold); }
+.sound-control small { display: block; margin-top: 4px; color: var(--muted); }
 
 .page-topline {
   position: relative;
@@ -458,20 +460,16 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
 .tile-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .split-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); }
 
-.project-topics { display: grid; gap: 12px; margin-top: 26px; }
+.project-topics { display: grid; width: min(100%, 860px); gap: 14px; margin: 26px auto 0; }
 .project-topic h3 { margin-bottom: 6px; color: var(--gold); }
-.partner-strip {
-  display: grid;
-  grid-auto-columns: minmax(110px, 1fr);
-  grid-auto-flow: column;
-  gap: 9px;
-  overflow-x: auto;
-  margin-top: 17px;
-  padding: 0 0 5px;
-  list-style: none;
-}
-.media-slot--logo { min-height: 56px; aspect-ratio: 1.7; background: var(--panel); }
-.media-slot--logo .media-icon { display: none; }
+.project-topic p + p { margin-top: 0.8em; }
+.partner-group + .partner-group { margin-top: 22px; }
+.partner-group h4 { color: var(--gold); margin-bottom: 10px; }
+.partner-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 145px), 1fr)); gap: 10px; padding: 0; list-style: none; }
+.partner-item { display: grid; align-items: center; justify-items: center; min-height: 82px; padding: 10px; text-align: center; }
+.partner-item:has(img) { background: #fff; }
+.partner-item img { width: 100%; height: 60px; object-fit: contain; }
+.partner-item span { font-size: 0.85rem; font-weight: 600; }
 
 .topic-tile {
   position: relative;
@@ -629,17 +627,58 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
 .audio-slot-label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-weight: 700; }
 .audio-slot small { color: var(--muted); font-weight: 400; }
 .audio-icon { flex: 0 0 38px; font-size: 1rem; }
-.audio-all { min-height: 30px; margin-inline-start: auto; padding: 4px 8px; font-size: 0.75rem; }
-.audio-wave { display: flex; align-items: center; justify-content: center; gap: 2px; height: 42px; overflow: hidden; }
-.audio-wave i { flex: 1 1 2px; height: var(--wave-height); border-radius: 3px; background: #a4b2e97a; }
-.audio-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
-.audio-controls button { padding: 4px 7px; border: 0; border-radius: 5px; background: #ffffff0e; color: var(--muted); }
-.audio-track { flex: 1 1 25px; height: 3px; border-radius: 5px; background: #a4b2e940; }
-.audio-slot audio { width: 100%; }
-.text-columns { margin-top: 13px; }
-.text-columns .text-slot { margin-top: 10px; }
-.lyrics-version p { margin-top: 7px; font-size: 0.9rem; }
-.lyrics-article-preview { display: grid; grid-template-columns: minmax(85px, 140px) minmax(0, 1fr); align-items: center; gap: 14px; }
+.audio-wave {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 52px;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #0d194a;
+}
+.audio-wave i { position: relative; flex: 1; height: 100%; }
+.audio-wave i::before, .audio-wave i::after { position: absolute; inset: 0; border-radius: 3px; content: ''; }
+.audio-wave i::before { inset-block: 46%; background: #a4b2e963; }
+.audio-wave i::after {
+  background: linear-gradient(to top, #e49d46, var(--gold) 48%, #fff1c6);
+  opacity: calc(var(--level, 0) * 0.8 + 0.2);
+  transform: scaleY(var(--level, 0));
+  box-shadow: 0 0 6px #ffc66750;
+}
+.audio-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; }
+.audio-play, .audio-mute { display: grid; flex: none; place-items: center; padding: 0; }
+.audio-play { width: 44px; height: 44px; border: 1px solid var(--gold); border-radius: 50%; background: var(--gold); color: var(--deep); }
+.audio-play:hover { background: #ffe4a1; }
+.audio-play:disabled { opacity: 0.5; }
+.audio-play-icon { width: 0; height: 0; margin-left: 3px; border-block: 7px solid transparent; border-left: 11px solid currentColor; }
+.audio-pause-icon { width: 12px; height: 14px; border-inline: 4px solid currentColor; }
+.audio-progress { display: grid; flex: 1 1 92px; min-width: 0; gap: 1px; }
+.audio-times { display: flex; justify-content: space-between; color: var(--muted); font-size: 0.72rem; font-variant-numeric: tabular-nums; }
+.audio-volume { display: flex; flex: 0 1 116px; align-items: center; gap: 7px; margin-inline-start: auto; }
+.audio-mute { width: 35px; height: 35px; border: 1px solid var(--gold-line); border-radius: 7px; background: var(--deep); color: var(--gold); }
+.audio-mute:hover { border-color: var(--gold); }
+.audio-mute svg { width: 18px; height: 18px; }
+.audio-range {
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  height: 24px;
+  margin: 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--gold) var(--range-progress), #a4b2e952 var(--range-progress)) center / 100% 4px no-repeat;
+  cursor: pointer;
+}
+.audio-range:disabled { cursor: default; opacity: 0.55; }
+.audio-range::-webkit-slider-thumb { appearance: none; width: 13px; height: 13px; border: 0; border-radius: 50%; background: var(--gold); }
+.audio-range::-moz-range-thumb { width: 13px; height: 13px; border: 0; border-radius: 50%; background: var(--gold); }
+.lyrics-layout { align-items: start; }
+.lyrics-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(12px, 3vw, 25px); }
+.lyrics-heading h4 { color: var(--gold); }
+.lyrics-heading p { margin: 6px 0 12px; font-size: 0.88rem; }
+.lyrics-verse { padding-block: 12px; border-top: 1px solid var(--line); font-size: 0.9rem; white-space: pre-line; }
+.video-player { display: block; width: min(100%, 880px); margin-inline: auto; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 10px; background: var(--deep); }
+.talkshow-recap > .video-player { margin-top: 20px; }
 .series-details { margin-top: 15px; padding-top: 9px; border-top: 1px solid var(--line); }
 .series-details summary { width: fit-content; padding: 5px 0; color: var(--gold); cursor: pointer; }
 .photo-gallery {
@@ -979,9 +1018,8 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
   border-radius: 9px;
   background: radial-gradient(ellipse at center, #3048b0, #101c56 80%);
 }
-.lute-diagram-link { display: block; grid-area: lute; border-radius: 8px; }
+.lute-illustration { grid-area: lute; }
 .lute-diagram img { width: 100%; height: clamp(220px, 35vw, 415px); object-fit: contain; transform: rotate(18deg); }
-.lute-diagram-link:hover img { filter: drop-shadow(0 0 10px var(--gold-line)); }
 .lute-labels { display: grid; gap: clamp(10px, 3.5vw, 43px); padding: 0; list-style: none; }
 .lute-labels--left { grid-area: left; text-align: right; }
 .lute-labels--right { grid-area: right; }
@@ -993,8 +1031,8 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
   background: var(--gold-line);
   content: '';
 }
-.lute-label { min-height: 38px; padding: 4px 7px; border: 1px solid var(--gold-line); border-radius: 6px; background: var(--deep); color: var(--ink); }
-.lute-label:hover { border-color: var(--gold); }
+.lute-label { color: var(--ink); font-weight: 600; }
+.lute-audio { width: min(100%, 520px); margin: 16px auto 0; }
 
 .article-link {
   display: inline-flex;
@@ -1231,7 +1269,7 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
   .hero-logo { margin-inline: auto; }
   .home-actions { justify-content: center; }
   .home-instrument img { height: 240px; }
-  .home-instrument .sound-toggle:first-child { justify-self: center; }
+  .home-instrument .sound-control:first-child { justify-self: center; }
   .hero-scenery::after { background-size: auto 100%; }
   .ambient-note { font-size: calc(var(--ambient-size) * 0.72); }
   .ambient-backdrop--subtle .ambient-note { --sway: 4px; font-size: calc(var(--ambient-size) * 0.66); }
@@ -1243,7 +1281,7 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
   .hero-mountains { left: 50%; width: 860px; max-width: none; transform: translateX(-50%); opacity: 0.74; }
   .page-landscape { inset: auto auto -8% 50%; width: 760px; max-width: none; transform: translateX(-50%); }
   .page-illustration { right: -7%; bottom: -15%; width: 130px; opacity: 0.22; }
-  .contact-layout, .split-layout, .feature-card {
+  .contact-layout, .split-layout, .feature-card, .video-grid, .instrument-cards, .instrument-media, .verse-media {
     grid-template-columns: minmax(0, 1fr);
   }
   .tile-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1259,6 +1297,7 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
   .world-branch h4 { margin: 0 0 8px; }
   .world-branch h4::before { top: 50%; right: 100%; bottom: auto; left: auto; width: 18px; height: 1px; }
   .lute-diagram { grid-template-areas: 'lute lute' 'left right'; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .lute-labels--left { text-align: left; }
   .lute-labels--left li { justify-content: start; }
   .lute-labels--left li::after, .lute-labels--right li::before { content: none; }
   .article-related .tile-grid--two { grid-template-columns: minmax(0, 1fr); }
