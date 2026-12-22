@@ -1,4 +1,5 @@
 import ArticleLink, { ArticleTitleLink } from '../components/ArticleLink.jsx'
+import ArticleTeaser from '../components/ArticleTeaser.jsx'
 import PhotoGallery from '../components/PhotoGallery.jsx'
 import { JourneyLinks, PageHeading, Section } from '../components/Wireframe.jsx'
 import { artwork } from '../artwork.js'
@@ -52,6 +53,7 @@ export default function GapThenPage() {
             ))}
           </ol>
         </div>
+        <ArticleTeaser slug="nguoi-giu-hon-then" />
       </Section>
 
       <Section {...sections[1]} tone="blue">

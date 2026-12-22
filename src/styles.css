@@ -470,6 +470,7 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
 .partner-item:has(img) { background: #fff; }
 .partner-item img { width: 100%; height: 60px; object-fit: contain; }
 .partner-item span { font-size: 0.85rem; font-weight: 600; }
+.partner-item--wide { grid-column: span 2; }
 
 .topic-tile {
   position: relative;
@@ -1307,6 +1308,7 @@ main:focus-visible, section:focus-visible { outline-offset: -3px; }
 }
 
 @media (max-width: 440px) {
+  .partner-item--wide { grid-column: 1 / -1; }
   .carousel { --carousel-gap: 7px; }
   .carousel--three { --slide-width: 100%; }
   .carousel-frame { gap: 3px; }

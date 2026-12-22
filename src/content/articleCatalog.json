@@ -1220,6 +1220,40 @@
     "row": 17
   },
   {
+    "slug": "nguoi-giu-hon-then",
+    "title": "Người giữ hồn Then từ câu hát truyền khẩu đến bàn tay chế tác đàn Tính",
+    "category": "gap-then",
+    "section": "thay-then",
+    "summary": "Câu chuyện về nghệ nhân Hoàng Văn Tâm, từ những ngày tự học hát Then đến hành trình chế tác đàn Tính thủ công và gìn giữ hồn cốt di sản.",
+    "cover": 0,
+    "headings": [
+      {
+        "id": "duong-vao-nghe",
+        "title": "Đường vào nghề từ chiếc đàn tự chế và lối học truyền khẩu",
+        "level": 2
+      },
+      {
+        "id": "che-tac-dan-tinh",
+        "title": "10 ngày tỉ mẩn cho một tiếng đàn “vừa tay”",
+        "level": 2
+      },
+      {
+        "id": "giu-phan-hon",
+        "title": "Giữ “phần hồn” trước làn sóng cách tân",
+        "level": 2
+      }
+    ],
+    "photos": [
+      {
+        "file": "talkshow-hoang-van-tam",
+        "alt": "Nghệ nhân Hoàng Văn Tâm giao lưu, trình diễn đàn Tính tại talkshow",
+        "width": 1440,
+        "height": 960,
+        "credit": "BTC Then Mạch Lưu Thanh"
+      }
+    ]
+  },
+  {
     "slug": "phia-sau-tieng-dan-tinh",
     "title": "Phía sau tiếng đàn Tính: Từ quả bầu khô đến thanh âm Mường Trời",
     "category": "gap-then",

@@ -12,7 +12,7 @@ const groups = [
     partners: [
       ['Logo nhà tài trợ hình kính', 'nha-tai-tro-kinh'],
       ['Logo nhà tài trợ màu hồng', 'nha-tai-tro-ha'],
-      ['Công ty CP Phát triển Truyền thông và Truyền hình Việt Nam'],
+      ['Công ty CP Phát triển Truyền thông và Truyền hình Việt Nam', 'truyen-thong-va-truyen-hinh-viet-nam', true],
       ['PVcomBank', 'pvcombank'],
     ],
   },
@@ -48,10 +48,10 @@ export default function ProjectPartners() {
         <div className="partner-group" key={title}>
           <h4>{title}</h4>
           <ul className="partner-grid">
-            {partners.map(([name, file]) => {
+            {partners.map(([name, file, wide]) => {
               const src = file === 'techz' ? techz : logos[`../assets/partners/${file}.webp`]
               return (
-                <li className="card partner-item" key={name}>
+                <li className={`card partner-item${wide ? ' partner-item--wide' : ''}`} key={name}>
                   {src ? <img src={src} alt={name} loading="lazy" decoding="async" /> : <span>{name}</span>}
                 </li>
               )
